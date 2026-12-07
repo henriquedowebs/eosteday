@@ -1,1170 +1,272 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="pt-BR">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  
-  <!-- SEO & Open Graph Meta Tags -->
-  <title>Oeste Day — Hospital Dia Especializado em Cirurgia Plástica | RJ</title>
-  <meta name="description" content="Centro cirúrgico de ponta no Rio de Janeiro dedicado exclusivamente a cirurgias plásticas eletivas. Conforto, cirurgiões membros da SBCP e Cirurgia Programada.">
-  <meta name="keywords" content="hospital dia, cirurgia plastica rj, lipoescultura rio de janeiro, mastopexia com protese, lipoabdominoplastia, jacarepagua, cirurgia programada">
-  <meta property="og:title" content="Oeste Day — Hospital Dia de Cirurgia Plástica no RJ">
-  <meta property="og:description" content="2.000 m² de infraestrutura cirúrgica eletiva em Jacarepaguá. Mais segurança, risco mínimo de infecção e recuperação no mesmo dia.">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hospital Oeste Day | Cirurgia Plástica no Rio de Janeiro</title>
+  <meta name="description" content="Hospital Dia especializado em cirurgia plástica eletiva em Jacarepaguá, Rio de Janeiro. Conheça a estrutura, os procedimentos e a Cirurgia Programada.">
+  <meta property="og:title" content="Hospital Oeste Day | Cirurgia Plástica no Rio de Janeiro">
+  <meta property="og:description" content="Conheça a estrutura do Hospital Oeste Day e planeje sua avaliação em Jacarepaguá.">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="pt_BR">
-
-  <!-- Tailwind CSS via CDN -->
-  <script src="https://cdn.tailwindcss.com"></script>
-  
-  <!-- Google Fonts: Plus Jakarta Sans -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-
-  <!-- Design System Flat Design -->
-  <link rel="stylesheet" href="flat-style.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;700&family=Manrope:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="home.css?v=midia-2">
+  <script src="home.js?v=midia-2" defer></script>
 </head>
-<body class="antialiased">
-
-  <!-- ========================================================================
-       1. NAVBAR (Flat, Sem Sombras, Ícones SVG, Dropdown Funcional)
-       ======================================================================== -->
-  <header class="sticky top-0 z-50 bg-white border-b-2 border-[#0B2545]">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
-      
-      <!-- Logo Branding -->
-      <a href="index.html" class="flex items-center gap-3 cursor-pointer group">
-        <div class="w-11 h-11 bg-[#0066CC] border-2 border-[#0B2545] flex items-center justify-center text-white font-extrabold text-lg rounded-[2px] transition-transform duration-150 group-hover:bg-[#00A86B]">
-          OD
-        </div>
-        <div>
-          <span class="block text-xl font-extrabold tracking-tight text-[#0B2545] leading-none">Oeste Day</span>
-          <span class="block text-[11px] font-bold uppercase tracking-wider text-[#0066CC] mt-1">Hospital Dia RJ</span>
-        </div>
-      </a>
-
-      <!-- Menu de Navegação Central -->
-      <nav aria-label="Navegação Principal" class="hidden md:flex items-center gap-6">
-        <a href="index.html" class="text-sm font-bold text-[#0066CC] border-b-2 border-[#0066CC] pb-1 cursor-pointer">Início</a>
-        
-        <!-- Dropdown Procedimentos -->
-        <div class="nav-item dropdown">
-          <a href="javascript:void(0)" class="dropdown-trigger text-sm font-bold text-[#0B2545] hover:text-[#0066CC] cursor-pointer" role="button" aria-haspopup="true" aria-expanded="false" id="menu-procedimentos">
-            <span>Procedimentos</span>
-            <!-- SVG Chevron Down -->
-            <svg class="w-4 h-4 stroke-[2.5]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
-          </a>
-          <ul class="dropdown-menu" aria-labelledby="menu-procedimentos">
-            <li><a href="lipoescultura.html">Lipoescultura / Lipo 360</a></li>
-            <li><a href="mastopexia-com-protese.html">Mastopexia com Prótese</a></li>
-            <li><a href="lipoabdominoplastia.html">Lipoabdominoplastia</a></li>
-            <li><a href="mastopexia-sem-protese.html">Mastopexia sem Prótese</a></li>
-          </ul>
-        </div>
-
-        <a href="sobre.html" class="text-sm font-bold text-[#0B2545] hover:text-[#0066CC] transition-colors cursor-pointer">Sobre Nós</a>
-        <a href="faq.html" class="text-sm font-bold text-[#0B2545] hover:text-[#0066CC] transition-colors cursor-pointer">FAQ</a>
-        <a href="contato.html" class="text-sm font-bold text-[#0B2545] hover:text-[#0066CC] transition-colors cursor-pointer">Contato</a>
+<body>
+  <a class="skip-link" href="#conteudo">Ir para o conteúdo</a>
+  <header class="topbar">
+    <div class="container navigation">
+      <a class="brand" href="index.html" aria-label="Hospital Oeste Day, início"><img src="assets/home/logo-oeste-day.png" alt="" width="144" height="40"></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="menu-principal" hidden>Menu</button>
+      <nav id="menu-principal" aria-label="Navegação principal">
+        <ul>
+          <li><a href="index.html" aria-current="page">Início</a></li>
+          <li><a href="#procedimentos-section">Procedimentos</a></li>
+<li><a href="sobre.html">Sobre Nós</a></li>
+<li><a href="faq.html">FAQ</a></li>
+<li><a href="contato.html">Contato</a></li>
+        </ul>
       </nav>
-
-      <!-- CTA Rápido Navbar -->
-      <div class="flex items-center gap-3">
-        <a href="contato.html" class="btn-flat-primary px-5 py-2.5 text-sm uppercase tracking-wider">
-          <!-- SVG Calendar -->
-          <svg class="w-4 h-4 stroke-[2]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg>
-          <span>Agendar Avaliação</span>
-        </a>
-      </div>
-
+      <a class="nav-phone" href="tel:+552137381500">(21) 3738-1500</a>
+      <a class="button nav-action" href="https://wa.me/552137381500">Agendar Avaliação <img src="assets/home/seta-acao.svg" alt=""></a>
     </div>
   </header>
-
-  <main>
-    <!-- ========================================================================
-         2. HERO SECTION (Foto de Fundo com Overlay, Headline & Ações 2D Flat)
-         ======================================================================== -->
-    <section class="relative py-20 lg:py-32 bg-[#0B2545] border-b-2 border-[#0B2545] overflow-hidden text-white">
-      <!-- Background Image with Dark Contrast Overlay -->
-      <div class="absolute inset-0 z-0">
-        <img 
-          src="https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&w=1920&q=80" 
-          alt="Centro Cirúrgico Hospital Oeste Day" 
-          class="w-full h-full object-cover object-center filter brightness-[0.35] contrast-[1.05]"
-          onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1586773860418-d37222d8fce3?auto=format&fit=crop&w=1920&q=80';"
-        />
-        <div class="absolute inset-0 bg-gradient-to-r from-[#0B2545]/95 via-[#0B2545]/85 to-[#0B2545]/70"></div>
+  <main id="conteudo">
+    <section class="hero" aria-labelledby="titulo">
+      <video class="hero-video" muted loop playsinline preload="none" aria-hidden="true" poster="assets/img_oest_day/hero-hospital.webp">
+        <source src="assets/img_oest_day/hero-hospital.mp4" type="video/mp4">
+      </video>
+      <div class="container hero-content">
+        <p class="eyebrow">Hospital Dia Especializado em Cirurgia Plástica • Jacarepaguá, RJ</p>
+        <h1 id="titulo">Realize a cirurgia plástica dos seus sonhos com a segurança de um hospital de ponta no Rio de Janeiro.</h1>
+        <p class="lead">Localizado em Jacarepaguá - Rio de Janeiro, o Hospital Oeste Day possui mais de 2000 m2 de infraestrutura cirúrgica dedicada exclusivamente a procedimentos eletivos.</p>
+        <div class="actions"><a class="button" href="https://wa.me/552137381500">Agendar Minha Avaliação <img src="assets/home/seta-acao.svg" alt=""></a><a class="button button-outline" href="#procedimentos-section">Conhecer Procedimentos <img src="assets/home/seta-contorno.svg" alt=""></a></div>
+        <dl class="hero-metrics">
+          <div><dt>2.000 m²</dt><dd>de estrutura cirúrgica</dd></div>
+          <div><dt>RJ</dt><dd>Jacarepaguá</dd></div>
+        </dl>
       </div>
-
-      <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="max-w-3xl">
-          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 bg-[#0066CC] text-white border-2 border-white rounded-[2px] font-bold text-xs uppercase tracking-wider mb-6">
-            <svg class="w-4 h-4 stroke-[2]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"/></svg>
-            <span>Hospital Dia Especializado em Cirurgia Plástica • Jacarepaguá, RJ</span>
+    </section>
+    <section class="section about" id="sobre-nos" aria-labelledby="sobre-titulo">
+      <div class="container about-layout">
+        <figure class="architecture">
+          <div class="architecture-carousel" role="group" aria-label="Fotos do Hospital Oeste Day">
+            <img class="is-current" src="assets/home/fachada.png" alt="Fachada do Hospital Oeste Day" width="480" height="680" loading="lazy">
+            <img src="assets/img_oest_day/unnamed%20(1).webp" alt="Sala de espera com poltronas e iluminação pendente" loading="lazy" aria-hidden="true">
+            <img src="assets/img_oest_day/unnamed%20(2).webp" alt="Vista da sala de espera a partir da entrada" loading="lazy" aria-hidden="true">
+            <img src="assets/img_oest_day/unnamed%20(3).webp" alt="Quarto com cama hospitalar e poltrona para acompanhante" loading="lazy" aria-hidden="true">
+            <img src="assets/img_oest_day/unnamed%20(4).webp" alt="Área de atendimento equipada com macas" loading="lazy" aria-hidden="true">
+            <img src="assets/img_oest_day/unnamed%20(5).webp" alt="Balcão de atendimento com a marca do hospital" loading="lazy" aria-hidden="true">
+            <img src="assets/img_oest_day/unnamed.webp" alt="Vista lateral da recepção do Hospital Oeste Day" loading="lazy" aria-hidden="true">
           </div>
-
-          <h1 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-white tracking-tight leading-[1.18] mb-6">
-            Realize a cirurgia plastica dos seus sonhos com a seguranca de um hospital de ponta no Rio de Janeiro.
-          </h1>
-
-          <p class="text-base sm:text-lg text-slate-200 leading-relaxed mb-10 font-normal max-w-2xl">
-            Localizado em Jacarepaguá - Rio de Janeiro, o Hospital Oeste Day possui mais de 2000 m2 de infraestrutura cirurgica dedicada exclusivamente a procedimentos eletivos.
-          </p>
-
-          <div class="flex flex-wrap items-center gap-4">
-            <a href="contato.html" class="btn-flat-primary px-8 py-4 text-base bg-[#FF6600] text-white hover:bg-[#e05a00] border-2 border-white">
-              <span>Agendar Minha Avaliação</span>
-              <svg class="w-5 h-5 stroke-[2.5]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
-            </a>
-            <a href="#procedimentos-section" class="btn-flat-outline px-8 py-4 text-base bg-white/10 text-white border-2 border-white hover:bg-white hover:text-[#0B2545]">
-              <span>Conhecer Procedimentos</span>
-            </a>
+          <figcaption><span>Centro Cirúrgico de Alta Complexidade</span><strong>Jacarepaguá - RJ</strong><span>Estrutura Própria • Grupo Capobianco</span></figcaption>
+        </figure>
+        <div class="about-copy">
+          <p class="eyebrow">Grupo Capobianco</p>
+          <h2 id="sobre-titulo">Excelência, segurança e<br> cuidado em cada detalhe.</h2>
+          <div class="prose"><p>Localizado em Jacarepaguá, no Rio de Janeiro, o Hospital Oeste Day faz parte do Grupo Capobianco, onde une a experiência e a credibilidade do Dr. Rogério Capobianco a uma estrutura hospitalar pensada para proporcionar segurança, conforto e tranquilidade aos pacientes.</p>
+<p>Além de sua localização estratégica, oferece facilidades de pagamento que tornam o acesso aos procedimentos mais conveniente, unindo excelência hospitalar, acolhimento e praticidade em um só lugar.</p>
+<p>Com ambientes planejados para oferecer uma experiência de cuidado diferenciada, o hospital prioriza a qualidade do atendimento e a segurança em cada etapa da jornada cirúrgica.</p></div>
+          <div class="feature-grid">
+            <article class="feature"><img src="assets/home/estrutura.svg" alt=""><div><h3>Estrutura e conforto</h3><p>Ambientes planejados para proporcionar tranquilidade e bem-estar.</p></div></article>
+            <article class="feature"><img src="assets/home/seguranca.svg" alt=""><div><h3>Segurança hospitalar</h3><p>Cuidado e atenção em cada etapa da jornada.</p></div></article>
+            <article class="feature"><img src="assets/home/pagamento.svg" alt=""><div><h3>Facilidades de pagamento</h3><p>Condições que oferecem mais flexibilidade ao financeiro.</p></div></article>
+            <article class="feature"><img src="assets/home/localizacao.svg" alt=""><div><h3>Localização estratégica</h3><p>Em Jacarepaguá, no Rio de Janeiro.</p></div></article>
           </div>
         </div>
       </div>
     </section>
-
-    <!-- ========================================================================
-         3. DIFERENCIAIS / SOBRE NÓS (2 Colunas: Foto Esquerda | Conteúdo Direita)
-         ======================================================================== -->
-    <section class="py-16 lg:py-24 bg-[#F4F6F9] border-b-2 border-[#CBD5E1]" id="sobre-nos">
-      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
-          
-          <!-- Coluna Esquerda: Foto Estrutural com Badge Flat -->
-          <div class="lg:col-span-5">
-            <div class="relative bg-white border-2 border-[#0B2545] p-3 rounded-[2px]">
-              <div class="absolute -top-3.5 left-4 bg-[#0B2545] text-white border-2 border-[#0B2545] px-3 py-0.5 font-extrabold text-[11px] uppercase tracking-wider rounded-[2px] z-10">
-                Estrutura Própria • Grupo Capobianco
-              </div>
-              <div class="relative overflow-hidden border-2 border-[#0B2545] rounded-[2px] aspect-[4/3] bg-slate-100">
-                <img 
-                  src="https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&w=900&q=80" 
-                  alt="Instalações Hospital Oeste Day - Grupo Capobianco" 
-                  class="w-full h-full object-cover"
-                />
-              </div>
-              <div class="mt-3 p-3 bg-[#F4F6F9] border-2 border-[#CBD5E1] rounded-[2px] flex items-center justify-between">
-                <div class="flex items-center gap-2">
-                  <div class="w-3 h-3 bg-[#00A86B] rounded-full"></div>
-                  <span class="text-xs font-bold text-[#0B2545]">Centro Cirúrgico de Alta Complexidade</span>
-                </div>
-                <span class="text-[11px] font-extrabold text-[#0066CC] uppercase">Jacarepaguá - RJ</span>
-              </div>
-            </div>
+    <section class="section results" id="resultados" aria-labelledby="resultados-titulo">
+      <div class="container">
+        <header class="section-heading">
+          <p class="eyebrow">Galeria Clínica</p>
+          <h2 id="resultados-titulo">Nossos Resultados</h2>
+          <p>Transformações reais e contornos esculpidos com excelência médica, tecnologia avançada e rigor hospitalar.</p>
+        </header>
+        <div class="card-grid results-grid">
+          <article class="result-card">
+            <div class="result-photo"><img src="assets/home/contorno-abdominal.png" alt="" loading="lazy" decoding="async"></div>
+            <div class="result-copy"><h3>Contorno Abdominal &amp; Cintura</h3><p>Lipoaspiração HD</p><p>Harmonização corporal com remoção estratégica de gordura e enxertia.</p></div>
+          </article>
+          <article class="result-card">
+            <div class="result-photo"><img src="assets/home/mamoplastia.png" alt="" loading="lazy" decoding="async"></div>
+            <div class="result-copy"><h3>Projeção Natural das Mamas</h3><p>Mamoplastia de Aumento</p><p>Prótese de silicone de alta performance com técnica de rápida recuperação.</p></div>
+          </article>
+          <article class="result-card">
+            <div class="result-photo"><img src="assets/home/abdominoplastia.png" alt="" loading="lazy" decoding="async"></div>
+            <div class="result-copy"><h3>Correção de Diástase e Flacidez</h3><p>Abdominoplastia</p><p>Reestruturação da parede muscular e retirada de excesso de pele pós-gestação.</p></div>
+          </article>
+          <article class="result-card">
+            <div class="result-photo"><img src="assets/home/mastopexia.png" alt="" loading="lazy" decoding="async"></div>
+            <div class="result-copy"><h3>Lifting e Reposicionamento Mamário</h3><p>Mastopexia</p><p>Elevação das mamas caídas restaurando a firmeza e o colo definido.</p></div>
+          </article>
+          <article class="result-card">
+            <div class="result-photo"><img src="assets/home/blefaroplastia.png" alt="" loading="lazy" decoding="async"></div>
+            <div class="result-copy"><h3>Rejuvenescimento do Olhar</h3><p>Blefaroplastia</p><p>Eliminação de bolsas e excesso de pele palpebral com cicatrizes imperceptíveis.</p></div>
+          </article>
+          <article class="result-card">
+            <div class="result-photo"><img src="assets/home/lipoenxertia.png" alt="" loading="lazy" decoding="async"></div>
+            <div class="result-copy"><h3>Volume e Projeção Glútea</h3><p>Lipoenxertia Glútea</p><p>Preenchimento autólogo com gordura purificada do próprio paciente.</p></div>
+          </article>
+        </div>
+        <p class="gallery-note">* Em conformidade com a Resolução CFM nº 2.336/2023 e CFM nº 1.974/11. Imagens com caráter ilustrativo de procedimentos médicos. Os resultados são estritamente individualizados e variam conforme a anatomia, biotipo e cicatrização de cada paciente.</p>
+        <a class="button" href="https://wa.me/552137381500">Quero Minha Transformação <img src="assets/home/seta-acao.svg" alt=""></a>
+      </div>
+    </section>
+    <section class="section catalog" id="procedimentos-section" aria-labelledby="procedimentos-titulo">
+      <div class="container">
+        <header class="section-heading">
+          <p class="eyebrow">Corpo Clínico &amp; Especialidades</p>
+          <h2 id="procedimentos-titulo">Procedimentos Cirúrgicos</h2>
+          <p>Conheça nosso catálogo cirúrgico completo e planeje seu procedimento com cirurgiões especialistas.</p>
+        </header>
+        <div class="catalog-group">
+          <h3>Procedimentos Corporais</h3>
+          <div class="card-grid">
+            <article class="procedure-card">
+              <p class="eyebrow">Contorno Corporal</p>
+              <h4>Lipoaspiração</h4><p>Remoção precisa de acúmulos de gordura resistente em flancos, abdômen e costas para uma silhueta harmoniosa.</p>
+              <a href="https://wa.me/552137381500?text=Ol%C3%A1%2C%20gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20Lipoaspira%C3%A7%C3%A3o.">Falar com especialista <img src="assets/home/seta-catalogo.svg" alt=""></a>
+            </article>
+            <article class="procedure-card">
+              <p class="eyebrow">Definição Muscular</p>
+              <h4>Lipoaspiração de Média Definição</h4><p>Realce das linhas anatômicas e musculares com aspecto atlético elegante e resultado natural.</p>
+              <a href="https://wa.me/552137381500?text=Ol%C3%A1%2C%20gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20Lipoaspira%C3%A7%C3%A3o%20de%20M%C3%A9dia%20Defini%C3%A7%C3%A3o.">Falar com especialista <img src="assets/home/seta-catalogo.svg" alt=""></a>
+            </article>
+            <article class="procedure-card">
+              <p class="eyebrow">Tecnologia Avançada</p>
+              <h4>Lipoaspiração com Argoplasma</h4><p>Associação da retração dérmica por plasma de argônio para máximo estímulo de colágeno e redução da flacidez.</p>
+              <a href="https://wa.me/552137381500?text=Ol%C3%A1%2C%20gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20Lipoaspira%C3%A7%C3%A3o%20com%20Argoplasma.">Falar com especialista <img src="assets/home/seta-catalogo.svg" alt=""></a>
+            </article>
           </div>
-
-          <!-- Coluna Direita: Narrativa & Grid 2x2 de Diferenciais -->
-          <div class="lg:col-span-7">
-            <div class="flat-badge text-[#0066CC] border-[#0066CC] bg-white mb-3">Grupo Capobianco</div>
-            
-            <h2 class="text-3xl sm:text-4xl font-extrabold text-[#0B2545] tracking-tight leading-tight mb-6">
-              Excelência, segurança e cuidado em cada detalhe.
-            </h2>
-
-            <div class="space-y-4 text-[#475569] text-base leading-relaxed font-medium mb-8">
-              <p>
-                Localizado em Jacarepaguá, no Rio de Janeiro, o Hospital Oeste Day faz parte do Grupo Capobianco, onde une a experiência e a credibilidade do Dr. Rogério Capobianco a uma estrutura hospitalar pensada para proporcionar segurança, conforto e tranquilidade aos pacientes.
-              </p>
-              <p>
-                Com ambientes planejados para oferecer uma experiência de cuidado diferenciada, o hospital prioriza a qualidade do atendimento e a segurança em cada etapa da jornada cirúrgica.
-              </p>
-              <p>
-                Além de sua localização estratégica, oferece facilidades de pagamento que tornam o acesso aos procedimentos mais conveniente, unindo excelência hospitalar, acolhimento e praticidade em um só lugar.
-              </p>
-            </div>
-
-            <!-- Grid 2x2 Diferenciais -->
-            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
-              
-              <!-- Card 1 -->
-              <div class="p-5 bg-white border-2 border-[#0B2545] rounded-[2px]">
-                <div class="w-10 h-10 bg-[#0066CC] text-white flex items-center justify-center rounded-[2px] border-2 border-[#0B2545] mb-3">
-                  <svg class="w-5 h-5 stroke-[2]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
-                </div>
-                <h3 class="text-base font-bold text-[#0B2545] mb-1">Segurança hospitalar</h3>
-                <p class="text-xs text-[#475569] leading-relaxed">Cuidado e atenção em cada etapa da jornada.</p>
-              </div>
-
-              <!-- Card 2 -->
-              <div class="p-5 bg-white border-2 border-[#0B2545] rounded-[2px]">
-                <div class="w-10 h-10 bg-[#00A86B] text-white flex items-center justify-center rounded-[2px] border-2 border-[#0B2545] mb-3">
-                  <svg class="w-5 h-5 stroke-[2]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"/></svg>
-                </div>
-                <h3 class="text-base font-bold text-[#0B2545] mb-1">Estrutura e conforto</h3>
-                <p class="text-xs text-[#475569] leading-relaxed">Ambientes planejados para proporcionar tranquilidade e bem-estar.</p>
-              </div>
-
-              <!-- Card 3 -->
-              <div class="p-5 bg-white border-2 border-[#0B2545] rounded-[2px]">
-                <div class="w-10 h-10 bg-[#FF6600] text-white flex items-center justify-center rounded-[2px] border-2 border-[#0B2545] mb-3">
-                  <svg class="w-5 h-5 stroke-[2]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
-                </div>
-                <h3 class="text-base font-bold text-[#0B2545] mb-1">Localização estratégica</h3>
-                <p class="text-xs text-[#475569] leading-relaxed">Em Jacarepaguá, no Rio de Janeiro.</p>
-              </div>
-
-              <!-- Card 4 -->
-              <div class="p-5 bg-white border-2 border-[#0B2545] rounded-[2px]">
-                <div class="w-10 h-10 bg-[#0B2545] text-white flex items-center justify-center rounded-[2px] border-2 border-[#0B2545] mb-3">
-                  <svg class="w-5 h-5 stroke-[2]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 10h18M7 15h1m4 0h1m-7 4h12a3 3 0 003-3V8a3 3 0 00-3-3H6a3 3 0 00-3 3v8a3 3 0 003 3z"/></svg>
-                </div>
-                <h3 class="text-base font-bold text-[#0B2545] mb-1">Facilidades de pagamento</h3>
-                <p class="text-xs text-[#475569] leading-relaxed">Condições que oferecem mais flexibilidade ao financeiro.</p>
-              </div>
-
-            </div>
-
+        </div>
+<div class="catalog-group">
+          <h3>Flacidez e Excesso de Pele</h3>
+          <div class="card-grid">
+            <article class="procedure-card">
+              <p class="eyebrow">Parede Abdominal</p>
+              <h4>Abdominoplastia</h4><p>Remoção do excesso de pele inferior e reposicionamento dos músculos retos abdominais (plicatura).</p>
+              <a href="https://wa.me/552137381500?text=Ol%C3%A1%2C%20gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20Abdominoplastia.">Falar com especialista <img src="assets/home/seta-catalogo.svg" alt=""></a>
+            </article>
+            <article class="procedure-card">
+              <p class="eyebrow">Braços Firmes</p>
+              <h4>Lifting de Braços (Braquioplastia)</h4><p>Retirada da pele pendular na região dos tríceps, restaurando o contorno dos membros superiores.</p>
+              <a href="https://wa.me/552137381500?text=Ol%C3%A1%2C%20gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20Lifting%20de%20Bra%C3%A7os%20(Braquioplastia).">Falar com especialista <img src="assets/home/seta-catalogo.svg" alt=""></a>
+            </article>
+            <article class="procedure-card">
+              <p class="eyebrow">Coxas Esculpidas</p>
+              <h4>Lifting de Coxas (Cruroplastia)</h4><p>Eliminação do atrito e da flacidez na face interna das coxas com cicatrizes estrategicamente posicionadas.</p>
+              <a href="https://wa.me/552137381500?text=Ol%C3%A1%2C%20gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20Lifting%20de%20Coxas%20(Cruroplastia).">Falar com especialista <img src="assets/home/seta-catalogo.svg" alt=""></a>
+            </article>
+            <article class="procedure-card">
+              <p class="eyebrow">Mínima Incisão</p>
+              <h4>Miniabdominoplastia</h4><p>Indicada para pacientes com acúmulo de pele moderado restrito à região infraumbilical.</p>
+              <a href="https://wa.me/552137381500?text=Ol%C3%A1%2C%20gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20Miniabdominoplastia.">Falar com especialista <img src="assets/home/seta-catalogo.svg" alt=""></a>
+            </article>
           </div>
-
+        </div>
+<div class="catalog-group">
+          <h3>Glúteos Sem Volume ou Projeção</h3>
+          <div class="card-grid">
+            <article class="procedure-card">
+              <p class="eyebrow">Preenchimento Natural</p>
+              <h4>Lipoenxertia Glútea</h4><p>Utilização da gordura purificada do próprio corpo para projetar, preencher depressões trocantéricas e arredondar os glúteos.</p>
+              <a href="https://wa.me/552137381500?text=Ol%C3%A1%2C%20gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20Lipoenxertia%20Gl%C3%BAtea.">Falar com especialista <img src="assets/home/seta-catalogo.svg" alt=""></a>
+            </article>
+          </div>
+        </div>
+        <div class="catalog-action"><a class="button" href="https://wa.me/552137381500">Dúvidas sobre Cirurgias? Fale Conosco <img src="assets/home/seta-acao.svg" alt=""></a></div>
+      </div>
+    </section>
+    <section class="section planning" id="cirurgia-programada" aria-labelledby="planejamento-titulo">
+      <div class="container">
+        <div class="planning-layout" id="planos-section">
+          <div class="planning-copy prose">
+            <p class="eyebrow">Facilidade &amp; Previsibilidade</p>
+            <p>Sua cirurgia com tranquilidade financeira</p>
+            <h2 id="planejamento-titulo">Sua cirurgia, no seu tempo<br> e com parcelas que cabem<br> no seu planejamento.</h2>
+            <p>Com a <strong>Cirurgia Programada do Hospital Oeste Day</strong>, você pode se organizar financeiramente para realizar sua cirurgia com mais tranquilidade, flexibilidade e segurança.</p>
+            <p>Tudo é planejado diretamente com o hospital, com condições facilitadas e liberdade para escolher a melhor forma de pagamento.</p>
+            <p><strong>Conheça as vantagens:</strong></p>
+            <ul class="advantages">
+              <li><img src="assets/home/confirmacao.svg" alt=""> Entrada facilitada: parcele em até 12x sem juros no cartão de crédito.</li>
+<li><img src="assets/home/confirmacao.svg" alt=""> Parcelas flexíveis: pague o restante via PIX, com opções semanais, quinzenais ou mensais.</li>
+<li><img src="assets/home/confirmacao.svg" alt=""> Sem consulta ao SPC/Serasa: mais facilidade para iniciar seu planejamento.</li>
+<li><img src="assets/home/confirmacao.svg" alt=""> Prazo de até 12 meses: com possibilidade de renovação.</li>
+<li><img src="assets/home/confirmacao.svg" alt=""> Antecipação livre: quite o valor restante quando desejar.</li>
+            </ul>
+            <p><strong>Planeje hoje a cirurgia que você deseja realizar.</strong></p>
+            <p>Entre em contato com nossa equipe, conheça as condições da Cirurgia Programada e descubra como dar o primeiro passo.</p>
+          </div>
+          <img src="assets/home/cirurgia-programada.png" alt="Ilustração de contorno abdominal" class="planning-photo" width="480" height="860" loading="lazy">
+        </div>
+        <aside class="planning-summary" aria-label="Resumo da Cirurgia Programada">
+          <p class="eyebrow">Programa Cirurgia Programada</p>
+          <h3>Seu próximo passo começa com um bom planejamento.</h3>
+          <p>Mais flexibilidade para organizar o pagamento da sua cirurgia, diretamente com o Grupo Capobianco.</p>
+          <dl class="planning-metrics">
+            <div><dt>12x</dt><dd>Sem juros na entrada</dd></div><div><dt>PIX</dt><dd>Parcelas flexíveis</dd></div>
+            <div><dt>12 meses</dt><dd>Prazo renovável</dd></div><div><dt>Sem consulta</dt><dd>Ao SPC/Serasa</dd></div>
+          </dl>
+          <a class="button" href="https://wa.me/552137381500">Quero planejar minha cirurgia <img src="assets/home/seta-acao.svg" alt=""></a>
+        </aside>
+      </div>
+    </section>
+    <section class="section testimonials" aria-labelledby="depoimentos-titulo">
+      <div class="container">
+        <header class="section-heading"><p class="eyebrow">Histórias Reais</p>
+          <h2 id="depoimentos-titulo">O que dizem as pacientes<br> que operaram no Oeste Day</h2>
+        </header>
+        <div class="card-grid">
+          <figure class="testimonial"><blockquote>“Fazer minha mastopexia com prótese no Oeste Day foi a melhor decisão. A sensação de estar em um hospital que só faz plástica me passou uma tranquilidade imensa. Voltei para casa no mesmo dia sem nenhuma dor!”</blockquote><figcaption><strong>Mariana S., 34 anos</strong><span>Mastopexia com Prótese</span></figcaption></figure>
+          <figure class="testimonial"><blockquote>“Optei pela Cirurgia Programada após ter gêmeos. Fui pagando sem pesar no bolso e quando chegou o dia da minha lipoabdominoplastia estava tudo resolvido. A barriga ficou retinha e sem diástase.”</blockquote><figcaption><strong>Carla M., 41 anos</strong><span>Lipoabdominoplastia</span></figcaption></figure>
+          <figure class="testimonial"><blockquote>“A cintura ficou super desenhada e a gordura enxertada no bumbum ficou perfeita, sem exageros. O atendimento da recepção e das enfermeiras foi impecável do início ao fim.”</blockquote><figcaption><strong>Juliana R., 28 anos</strong><span>Lipoescultura 360</span></figcaption></figure>
         </div>
       </div>
     </section>
-
-    <!-- ========================================================================
-         NOSSOS RESULTADOS (Carrossel Contínuo em Loop de Fotos • Padrão Flat 2D)
-         ======================================================================== -->
-    <section class="py-16 lg:py-24 bg-[#0B2545] border-b-2 border-[#0B2545] overflow-hidden text-white" id="resultados">
-      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mb-10">
-        <div class="flex flex-col md:flex-row md:items-end justify-between gap-6">
-          <div>
-            <div class="inline-flex items-center gap-2 px-3 py-1 bg-[#0066CC] text-white border-2 border-white rounded-[2px] font-bold text-xs uppercase tracking-wider mb-3">
-              Galeria Clínica
-            </div>
-            <h2 class="text-3xl sm:text-4xl font-extrabold text-white tracking-tight">
-              Nossos Resultados
-            </h2>
-            <p class="text-slate-300 text-sm sm:text-base mt-2 max-w-2xl font-medium">
-              Transformações reais e contornos esculpidos com excelência médica, tecnologia avançada e rigor hospitalar.
-            </p>
-          </div>
-          <a href="contato.html" class="btn-flat-primary px-6 py-3 text-sm shrink-0 bg-[#FF6600] text-white border-2 border-white hover:bg-[#e05a00]">
-            <span>Quero Minha Transformação</span>
-            <svg class="w-4 h-4 stroke-[2]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
-          </a>
-        </div>
-      </div>
-
-      <!-- Trilha do Carrossel em Loop Infinito -->
-      <div class="w-full overflow-hidden relative">
-        <div class="flex gap-6 animate-infinite-loop w-max py-2">
-          
-          <!-- Card 1 -->
-          <div class="w-72 sm:w-80 shrink-0 bg-white border-2 border-[#CBD5E1] p-3 rounded-[2px] text-[#0B2545]">
-            <div class="relative aspect-[4/3] overflow-hidden rounded-[2px] border-2 border-[#0B2545] mb-3 bg-slate-100">
-              <img src="https://images.unsplash.com/photo-1516549655169-df83a0774514?auto=format&fit=crop&w=600&q=80" alt="Resultado Lipoaspiração e Definição" class="w-full h-full object-cover">
-              <span class="absolute top-2 left-2 bg-[#0066CC] text-white font-extrabold text-[10px] uppercase px-2 py-0.5 rounded-[2px] border border-white">Lipoaspiração HD</span>
-            </div>
-            <h4 class="font-bold text-sm text-[#0B2545]">Contorno Abdominal & Cintura</h4>
-            <p class="text-xs text-[#475569] mt-1">Harmonização corporal com remoção estratégica de gordura e enxertia.</p>
-          </div>
-
-          <!-- Card 2 -->
-          <div class="w-72 sm:w-80 shrink-0 bg-white border-2 border-[#CBD5E1] p-3 rounded-[2px] text-[#0B2545]">
-            <div class="relative aspect-[4/3] overflow-hidden rounded-[2px] border-2 border-[#0B2545] mb-3 bg-slate-100">
-              <img src="https://images.unsplash.com/photo-1579684385127-1ef15d508118?auto=format&fit=crop&w=600&q=80" alt="Resultado Mamoplastia de Aumento" class="w-full h-full object-cover">
-              <span class="absolute top-2 left-2 bg-[#00A86B] text-white font-extrabold text-[10px] uppercase px-2 py-0.5 rounded-[2px] border border-white">Mamoplastia de Aumento</span>
-            </div>
-            <h4 class="font-bold text-sm text-[#0B2545]">Projeção Natural das Mamas</h4>
-            <p class="text-xs text-[#475569] mt-1">Prótese de silicone de alta performance com técnica de rápida recuperação.</p>
-          </div>
-
-          <!-- Card 3 -->
-          <div class="w-72 sm:w-80 shrink-0 bg-white border-2 border-[#CBD5E1] p-3 rounded-[2px] text-[#0B2545]">
-            <div class="relative aspect-[4/3] overflow-hidden rounded-[2px] border-2 border-[#0B2545] mb-3 bg-slate-100">
-              <img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=600&q=80" alt="Resultado Abdominoplastia" class="w-full h-full object-cover">
-              <span class="absolute top-2 left-2 bg-[#FF6600] text-white font-extrabold text-[10px] uppercase px-2 py-0.5 rounded-[2px] border border-white">Abdominoplastia</span>
-            </div>
-            <h4 class="font-bold text-sm text-[#0B2545]">Correção de Diástase e Flacidez</h4>
-            <p class="text-xs text-[#475569] mt-1">Reestruturação da parede muscular e retirada de excesso de pele pós-gestação.</p>
-          </div>
-
-          <!-- Card 4 -->
-          <div class="w-72 sm:w-80 shrink-0 bg-white border-2 border-[#CBD5E1] p-3 rounded-[2px] text-[#0B2545]">
-            <div class="relative aspect-[4/3] overflow-hidden rounded-[2px] border-2 border-[#0B2545] mb-3 bg-slate-100">
-              <img src="https://images.unsplash.com/photo-1512290900672-1f02302636e7?auto=format&fit=crop&w=600&q=80" alt="Resultado Mastopexia com Prótese" class="w-full h-full object-cover">
-              <span class="absolute top-2 left-2 bg-[#0066CC] text-white font-extrabold text-[10px] uppercase px-2 py-0.5 rounded-[2px] border border-white">Mastopexia</span>
-            </div>
-            <h4 class="font-bold text-sm text-[#0B2545]">Lifting e Reposicionamento Mamário</h4>
-            <p class="text-xs text-[#475569] mt-1">Elevação das mamas caídas restaurando a firmeza e o colo definido.</p>
-          </div>
-
-          <!-- Card 5 -->
-          <div class="w-72 sm:w-80 shrink-0 bg-white border-2 border-[#CBD5E1] p-3 rounded-[2px] text-[#0B2545]">
-            <div class="relative aspect-[4/3] overflow-hidden rounded-[2px] border-2 border-[#0B2545] mb-3 bg-slate-100">
-              <img src="https://images.unsplash.com/photo-1527613426441-4da17471b66d?auto=format&fit=crop&w=600&q=80" alt="Resultado Blefaroplastia e Harmonização" class="w-full h-full object-cover">
-              <span class="absolute top-2 left-2 bg-[#00A86B] text-white font-extrabold text-[10px] uppercase px-2 py-0.5 rounded-[2px] border border-white">Blefaroplastia</span>
-            </div>
-            <h4 class="font-bold text-sm text-[#0B2545]">Rejuvenescimento do Olhar</h4>
-            <p class="text-xs text-[#475569] mt-1">Eliminação de bolsas e excesso de pele palpebral com cicatrizes imperceptíveis.</p>
-          </div>
-
-          <!-- Card 6 -->
-          <div class="w-72 sm:w-80 shrink-0 bg-white border-2 border-[#CBD5E1] p-3 rounded-[2px] text-[#0B2545]">
-            <div class="relative aspect-[4/3] overflow-hidden rounded-[2px] border-2 border-[#0B2545] mb-3 bg-slate-100">
-              <img src="https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?auto=format&fit=crop&w=600&q=80" alt="Resultado Lipoenxertia Glútea" class="w-full h-full object-cover">
-              <span class="absolute top-2 left-2 bg-[#FF6600] text-white font-extrabold text-[10px] uppercase px-2 py-0.5 rounded-[2px] border border-white">Lipoenxertia Glútea</span>
-            </div>
-            <h4 class="font-bold text-sm text-[#0B2545]">Volume e Projeção Glútea</h4>
-            <p class="text-xs text-[#475569] mt-1">Preenchimento autólogo com gordura purificada do próprio paciente.</p>
-          </div>
-
-          <!-- CONJUNTO DUPLICADO PARA LOOP CONTÍNUO A -50% -->
-          <div class="w-72 sm:w-80 shrink-0 bg-white border-2 border-[#CBD5E1] p-3 rounded-[2px] text-[#0B2545]" aria-hidden="true">
-            <div class="relative aspect-[4/3] overflow-hidden rounded-[2px] border-2 border-[#0B2545] mb-3 bg-slate-100">
-              <img src="https://images.unsplash.com/photo-1516549655169-df83a0774514?auto=format&fit=crop&w=600&q=80" alt="" class="w-full h-full object-cover">
-              <span class="absolute top-2 left-2 bg-[#0066CC] text-white font-extrabold text-[10px] uppercase px-2 py-0.5 rounded-[2px] border border-white">Lipoaspiração HD</span>
-            </div>
-            <h4 class="font-bold text-sm text-[#0B2545]">Contorno Abdominal & Cintura</h4>
-            <p class="text-xs text-[#475569] mt-1">Harmonização corporal com remoção estratégica de gordura e enxertia.</p>
-          </div>
-
-          <div class="w-72 sm:w-80 shrink-0 bg-white border-2 border-[#CBD5E1] p-3 rounded-[2px] text-[#0B2545]" aria-hidden="true">
-            <div class="relative aspect-[4/3] overflow-hidden rounded-[2px] border-2 border-[#0B2545] mb-3 bg-slate-100">
-              <img src="https://images.unsplash.com/photo-1579684385127-1ef15d508118?auto=format&fit=crop&w=600&q=80" alt="" class="w-full h-full object-cover">
-              <span class="absolute top-2 left-2 bg-[#00A86B] text-white font-extrabold text-[10px] uppercase px-2 py-0.5 rounded-[2px] border border-white">Mamoplastia de Aumento</span>
-            </div>
-            <h4 class="font-bold text-sm text-[#0B2545]">Projeção Natural das Mamas</h4>
-            <p class="text-xs text-[#475569] mt-1">Prótese de silicone de alta performance com técnica de rápida recuperação.</p>
-          </div>
-
-          <div class="w-72 sm:w-80 shrink-0 bg-white border-2 border-[#CBD5E1] p-3 rounded-[2px] text-[#0B2545]" aria-hidden="true">
-            <div class="relative aspect-[4/3] overflow-hidden rounded-[2px] border-2 border-[#0B2545] mb-3 bg-slate-100">
-              <img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=600&q=80" alt="" class="w-full h-full object-cover">
-              <span class="absolute top-2 left-2 bg-[#FF6600] text-white font-extrabold text-[10px] uppercase px-2 py-0.5 rounded-[2px] border border-white">Abdominoplastia</span>
-            </div>
-            <h4 class="font-bold text-sm text-[#0B2545]">Correção de Diástase e Flacidez</h4>
-            <p class="text-xs text-[#475569] mt-1">Reestruturação da parede muscular e retirada de excesso de pele pós-gestação.</p>
-          </div>
-
-          <div class="w-72 sm:w-80 shrink-0 bg-white border-2 border-[#CBD5E1] p-3 rounded-[2px] text-[#0B2545]" aria-hidden="true">
-            <div class="relative aspect-[4/3] overflow-hidden rounded-[2px] border-2 border-[#0B2545] mb-3 bg-slate-100">
-              <img src="https://images.unsplash.com/photo-1512290900672-1f02302636e7?auto=format&fit=crop&w=600&q=80" alt="" class="w-full h-full object-cover">
-              <span class="absolute top-2 left-2 bg-[#0066CC] text-white font-extrabold text-[10px] uppercase px-2 py-0.5 rounded-[2px] border border-white">Mastopexia</span>
-            </div>
-            <h4 class="font-bold text-sm text-[#0B2545]">Lifting e Reposicionamento Mamário</h4>
-            <p class="text-xs text-[#475569] mt-1">Elevação das mamas caídas restaurando a firmeza e o colo definido.</p>
-          </div>
-
-          <div class="w-72 sm:w-80 shrink-0 bg-white border-2 border-[#CBD5E1] p-3 rounded-[2px] text-[#0B2545]" aria-hidden="true">
-            <div class="relative aspect-[4/3] overflow-hidden rounded-[2px] border-2 border-[#0B2545] mb-3 bg-slate-100">
-              <img src="https://images.unsplash.com/photo-1527613426441-4da17471b66d?auto=format&fit=crop&w=600&q=80" alt="" class="w-full h-full object-cover">
-              <span class="absolute top-2 left-2 bg-[#00A86B] text-white font-extrabold text-[10px] uppercase px-2 py-0.5 rounded-[2px] border border-white">Blefaroplastia</span>
-            </div>
-            <h4 class="font-bold text-sm text-[#0B2545]">Rejuvenescimento do Olhar</h4>
-            <p class="text-xs text-[#475569] mt-1">Eliminação de bolsas e excesso de pele palpebral com cicatrizes imperceptíveis.</p>
-          </div>
-
-          <div class="w-72 sm:w-80 shrink-0 bg-white border-2 border-[#CBD5E1] p-3 rounded-[2px] text-[#0B2545]" aria-hidden="true">
-            <div class="relative aspect-[4/3] overflow-hidden rounded-[2px] border-2 border-[#0B2545] mb-3 bg-slate-100">
-              <img src="https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?auto=format&fit=crop&w=600&q=80" alt="" class="w-full h-full object-cover">
-              <span class="absolute top-2 left-2 bg-[#FF6600] text-white font-extrabold text-[10px] uppercase px-2 py-0.5 rounded-[2px] border border-white">Lipoenxertia Glútea</span>
-            </div>
-            <h4 class="font-bold text-sm text-[#0B2545]">Volume e Projeção Glútea</h4>
-            <p class="text-xs text-[#475569] mt-1">Preenchimento autólogo com gordura purificada do próprio paciente.</p>
-          </div>
-
-        </div>
-      </div>
-
-      <!-- Compliance Disclaimer CFM -->
-      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mt-8">
-        <div class="p-3 bg-[#081a31] border-2 border-slate-700 rounded-[2px]">
-          <p class="text-[11px] text-slate-300 font-medium leading-relaxed">
-            * Em conformidade com a Resolução CFM nº 2.336/2023 e CFM nº 1.974/11. Imagens com caráter ilustrativo de procedimentos médicos. Os resultados são estritamente individualizados e variam conforme a anatomia, biotipo e cicatrização de cada paciente.
-          </p>
-        </div>
-      </div>
-    </section>
-
-    <!-- ========================================================================
-         4. PROCEDIMENTOS CIRÚRGICOS (Abas Interativas Flat • Catálogo Completo)
-         ======================================================================== -->
-    <section class="py-16 lg:py-20 bg-white border-b-2 border-[#CBD5E1]" id="procedimentos-section">
-      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        
-        <div class="flex flex-col md:flex-row md:items-end justify-between mb-8 gap-4">
-          <div>
-            <div class="flat-badge text-[#0066CC] border-[#0066CC] mb-2">Corpo Clínico & Especialidades</div>
-            <h2 class="text-3xl sm:text-4xl font-extrabold text-[#0B2545] tracking-tight">
-              Procedimentos Cirúrgicos
-            </h2>
-            <p class="text-sm text-[#475569] mt-1 font-medium">
-              Conheça nosso catálogo cirúrgico completo e planeje seu procedimento com cirurgiões especialistas.
-            </p>
-          </div>
-          <a href="contato.html" class="btn-flat-outline px-6 py-2.5 text-sm shrink-0">
-            <span>Dúvidas sobre Cirurgias? Fale Conosco</span>
-          </a>
-        </div>
-
-        <!-- Abas Seletoras Flat -->
-        <div class="flex flex-wrap gap-2 mb-8 border-b-2 border-[#CBD5E1] pb-4">
-          <button 
-            type="button" 
-            data-tab-target="tab-corporais" 
-            class="tab-btn is-active px-5 py-2.5 text-sm font-bold uppercase tracking-wider rounded-[2px] border-2 border-[#0B2545] bg-[#0066CC] text-white transition-all cursor-pointer">
-            Procedimentos Corporais
-          </button>
-          <button 
-            type="button" 
-            data-tab-target="tab-mamarios" 
-            class="tab-btn px-5 py-2.5 text-sm font-bold uppercase tracking-wider rounded-[2px] border-2 border-[#CBD5E1] bg-[#F4F6F9] text-[#0B2545] hover:border-[#0B2545] transition-all cursor-pointer">
-            Procedimentos Mamários
-          </button>
-          <button 
-            type="button" 
-            data-tab-target="tab-faciais" 
-            class="tab-btn px-5 py-2.5 text-sm font-bold uppercase tracking-wider rounded-[2px] border-2 border-[#CBD5E1] bg-[#F4F6F9] text-[#0B2545] hover:border-[#0B2545] transition-all cursor-pointer">
-            Procedimentos Faciais
-          </button>
-          <button 
-            type="button" 
-            data-tab-target="tab-intimos" 
-            class="tab-btn px-5 py-2.5 text-sm font-bold uppercase tracking-wider rounded-[2px] border-2 border-[#CBD5E1] bg-[#F4F6F9] text-[#0B2545] hover:border-[#0B2545] transition-all cursor-pointer">
-            Procedimentos Íntimos
-          </button>
-          <button 
-            type="button" 
-            data-tab-target="tab-folicular" 
-            class="tab-btn px-5 py-2.5 text-sm font-bold uppercase tracking-wider rounded-[2px] border-2 border-[#CBD5E1] bg-[#F4F6F9] text-[#0B2545] hover:border-[#0B2545] transition-all cursor-pointer">
-            Transplante Folicular
-          </button>
-        </div>
-
-        <!-- Painéis de Conteúdo das Abas -->
-        <div id="tabs-content">
-          
-          <!-- TAB 1: PROCEDIMENTOS CORPORAIS -->
-          <div data-tab-panel="tab-corporais" class="space-y-8">
-            
-            <!-- Subgrupo A: Gordura localizada e contorno corporal -->
-            <div>
-              <div class="flex items-center gap-2 mb-4">
-                <span class="w-2.5 h-2.5 bg-[#0066CC]"></span>
-                <h3 class="text-lg font-extrabold text-[#0B2545] uppercase tracking-wide">Gordura localizada e contorno corporal</h3>
-              </div>
-              <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
-                <!-- Lipoaspiração -->
-                <div class="flat-card p-6 flex flex-col justify-between">
-                  <div>
-                    <span class="text-[11px] font-extrabold uppercase text-[#0066CC] tracking-wider block mb-1">Contorno Corporal</span>
-                    <h4 class="text-xl font-bold text-[#0B2545] mb-2">Lipoaspiração</h4>
-                    <p class="text-xs text-[#475569] leading-relaxed font-medium mb-4">
-                      Remoção precisa de acúmulos de gordura resistente em flancos, abdômen e costas para uma silhueta harmoniosa.
-                    </p>
-                  </div>
-                  <a href="lipoescultura.html" class="btn-flat-primary w-full py-2.5 text-xs uppercase tracking-wider text-center">
-                    <span>Saber Mais</span>
-                  </a>
-                </div>
-                <!-- Lipoaspiração de Média Definição -->
-                <div class="flat-card p-6 flex flex-col justify-between">
-                  <div>
-                    <span class="text-[11px] font-extrabold uppercase text-[#0066CC] tracking-wider block mb-1">Definição Muscular</span>
-                    <h4 class="text-xl font-bold text-[#0B2545] mb-2">Lipoaspiração de Média Definição</h4>
-                    <p class="text-xs text-[#475569] leading-relaxed font-medium mb-4">
-                      Realce das linhas anatômicas e musculares com aspecto atlético elegante e resultado natural.
-                    </p>
-                  </div>
-                  <a href="contato.html" class="btn-flat-outline w-full py-2.5 text-xs uppercase tracking-wider text-center">
-                    <span>Falar com Especialista</span>
-                  </a>
-                </div>
-                <!-- Lipoaspiração com Argoplasma -->
-                <div class="flat-card p-6 flex flex-col justify-between">
-                  <div>
-                    <span class="text-[11px] font-extrabold uppercase text-[#00A86B] tracking-wider block mb-1">Tecnologia Avançada</span>
-                    <h4 class="text-xl font-bold text-[#0B2545] mb-2">Lipoaspiração com Argoplasma</h4>
-                    <p class="text-xs text-[#475569] leading-relaxed font-medium mb-4">
-                      Associação da retração dérmica por plasma de argônio para máximo estímulo de colágeno e redução da flacidez.
-                    </p>
-                  </div>
-                  <a href="contato.html" class="btn-flat-outline w-full py-2.5 text-xs uppercase tracking-wider text-center">
-                    <span>Falar com Especialista</span>
-                  </a>
-                </div>
-              </div>
-            </div>
-
-            <!-- Subgrupo B: Flacidez e excesso de pele -->
-            <div>
-              <div class="flex items-center gap-2 mb-4">
-                <span class="w-2.5 h-2.5 bg-[#FF6600]"></span>
-                <h3 class="text-lg font-extrabold text-[#0B2545] uppercase tracking-wide">Flacidez e excesso de pele</h3>
-              </div>
-              <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
-                <!-- Abdominoplastia -->
-                <div class="flat-card p-6 flex flex-col justify-between">
-                  <div>
-                    <span class="text-[11px] font-extrabold uppercase text-[#FF6600] tracking-wider block mb-1">Parede Abdominal</span>
-                    <h4 class="text-lg font-bold text-[#0B2545] mb-2">Abdominoplastia</h4>
-                    <p class="text-xs text-[#475569] leading-relaxed font-medium mb-4">
-                      Remoção do excesso de pele inferior e reposicionamento dos músculos retos abdominais (plicatura).
-                    </p>
-                  </div>
-                  <a href="lipoabdominoplastia.html" class="btn-flat-primary w-full py-2.5 text-xs uppercase tracking-wider text-center">
-                    <span>Saber Mais</span>
-                  </a>
-                </div>
-                <!-- Miniabdominoplastia -->
-                <div class="flat-card p-6 flex flex-col justify-between">
-                  <div>
-                    <span class="text-[11px] font-extrabold uppercase text-[#FF6600] tracking-wider block mb-1">Mínima Incisão</span>
-                    <h4 class="text-lg font-bold text-[#0B2545] mb-2">Miniabdominoplastia</h4>
-                    <p class="text-xs text-[#475569] leading-relaxed font-medium mb-4">
-                      Indicada para pacientes com acúmulo de pele moderado restrito à região infraumbilical.
-                    </p>
-                  </div>
-                  <a href="contato.html" class="btn-flat-outline w-full py-2.5 text-xs uppercase tracking-wider text-center">
-                    <span>Falar com Especialista</span>
-                  </a>
-                </div>
-                <!-- Braquioplastia -->
-                <div class="flat-card p-6 flex flex-col justify-between">
-                  <div>
-                    <span class="text-[11px] font-extrabold uppercase text-[#0066CC] tracking-wider block mb-1">Braços Firmes</span>
-                    <h4 class="text-lg font-bold text-[#0B2545] mb-2">Lifting de Braços (Braquioplastia)</h4>
-                    <p class="text-xs text-[#475569] leading-relaxed font-medium mb-4">
-                      Retirada da pele pendular na região dos tríceps, restaurando o contorno dos membros superiores.
-                    </p>
-                  </div>
-                  <a href="contato.html" class="btn-flat-outline w-full py-2.5 text-xs uppercase tracking-wider text-center">
-                    <span>Falar com Especialista</span>
-                  </a>
-                </div>
-                <!-- Cruroplastia -->
-                <div class="flat-card p-6 flex flex-col justify-between">
-                  <div>
-                    <span class="text-[11px] font-extrabold uppercase text-[#0066CC] tracking-wider block mb-1">Coxas Esculpidas</span>
-                    <h4 class="text-lg font-bold text-[#0B2545] mb-2">Lifting de Coxas (Cruroplastia)</h4>
-                    <p class="text-xs text-[#475569] leading-relaxed font-medium mb-4">
-                      Eliminação do atrito e da flacidez na face interna das coxas com cicatrizes estrategicamente posicionadas.
-                    </p>
-                  </div>
-                  <a href="contato.html" class="btn-flat-outline w-full py-2.5 text-xs uppercase tracking-wider text-center">
-                    <span>Falar com Especialista</span>
-                  </a>
-                </div>
-              </div>
-            </div>
-
-            <!-- Subgrupo C: Glúteos sem volume ou projeção -->
-            <div>
-              <div class="flex items-center gap-2 mb-4">
-                <span class="w-2.5 h-2.5 bg-[#00A86B]"></span>
-                <h3 class="text-lg font-extrabold text-[#0B2545] uppercase tracking-wide">Glúteos sem volume ou projeção</h3>
-              </div>
-              <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
-                <!-- Lipoenxertia Glútea -->
-                <div class="flat-card p-6 flex flex-col justify-between">
-                  <div>
-                    <span class="text-[11px] font-extrabold uppercase text-[#00A86B] tracking-wider block mb-1">Preenchimento Natural</span>
-                    <h4 class="text-xl font-bold text-[#0B2545] mb-2">Lipoenxertia Glútea</h4>
-                    <p class="text-xs text-[#475569] leading-relaxed font-medium mb-4">
-                      Utilização da gordura purificada do próprio corpo para projetar, preencher depressões trocantéricas e arredondar os glúteos.
-                    </p>
-                  </div>
-                  <a href="contato.html" class="btn-flat-outline w-full py-2.5 text-xs uppercase tracking-wider text-center">
-                    <span>Falar com Especialista</span>
-                  </a>
-                </div>
-              </div>
-            </div>
-
-          </div>
-
-          <!-- TAB 2: PROCEDIMENTOS MAMÁRIOS -->
-          <div data-tab-panel="tab-mamarios" class="hidden space-y-8">
-            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
-              
-              <!-- Mamoplastia de Aumento -->
-              <div class="flat-card p-6 flex flex-col justify-between">
-                <div>
-                  <span class="text-[11px] font-extrabold uppercase text-[#0066CC] tracking-wider block mb-1">Mamas Pequenas ou Sem Volume</span>
-                  <h4 class="text-lg font-bold text-[#0B2545] mb-2">Mamoplastia de Aumento</h4>
-                  <p class="text-xs text-[#475569] leading-relaxed font-medium mb-4">
-                    Inclusão de próteses de silicone de alta coesividade com simulação de volume e perfil ideal para o seu tórax.
-                  </p>
-                </div>
-                <a href="mastopexia-com-protese.html" class="btn-flat-primary w-full py-2.5 text-xs uppercase tracking-wider text-center">
-                  <span>Saber Mais</span>
-                </a>
-              </div>
-
-              <!-- Mamoplastia Redutora -->
-              <div class="flat-card p-6 flex flex-col justify-between">
-                <div>
-                  <span class="text-[11px] font-extrabold uppercase text-[#FF6600] tracking-wider block mb-1">Mamas Grandes / Desconforto</span>
-                  <h4 class="text-lg font-bold text-[#0B2545] mb-2">Mamoplastia Redutora</h4>
-                  <p class="text-xs text-[#475569] leading-relaxed font-medium mb-4">
-                    Alívio de peso, dores na coluna e desconforto postural através da remoção cirúrgica do excesso de tecido mamário.
-                  </p>
-                </div>
-                <a href="mastopexia-sem-protese.html" class="btn-flat-primary w-full py-2.5 text-xs uppercase tracking-wider text-center">
-                  <span>Saber Mais</span>
-                </a>
-              </div>
-
-              <!-- Mastopexia -->
-              <div class="flat-card p-6 flex flex-col justify-between">
-                <div>
-                  <span class="text-[11px] font-extrabold uppercase text-[#00A86B] tracking-wider block mb-1">Flacidez e Queda das Mamas</span>
-                  <h4 class="text-lg font-bold text-[#0B2545] mb-2">Mastopexia</h4>
-                  <p class="text-xs text-[#475569] leading-relaxed font-medium mb-4">
-                    Lifting mamário para elevar mamas caídas, reposicionar aréolas e devolver o colo firme (com ou sem prótese).
-                  </p>
-                </div>
-                <a href="mastopexia-com-protese.html" class="btn-flat-primary w-full py-2.5 text-xs uppercase tracking-wider text-center">
-                  <span>Saber Mais</span>
-                </a>
-              </div>
-
-              <!-- Ginecomastia -->
-              <div class="flat-card p-6 flex flex-col justify-between">
-                <div>
-                  <span class="text-[11px] font-extrabold uppercase text-[#0B2545] tracking-wider block mb-1">Mama Masculina Aumentada</span>
-                  <h4 class="text-lg font-bold text-[#0B2545] mb-2">Ginecomastia</h4>
-                  <p class="text-xs text-[#475569] leading-relaxed font-medium mb-4">
-                    Correção cirúrgica do desenvolvimento excessivo de glândula mamária ou acúmulo adiposo no tórax masculino.
-                  </p>
-                </div>
-                <a href="contato.html" class="btn-flat-outline w-full py-2.5 text-xs uppercase tracking-wider text-center">
-                  <span>Falar com Especialista</span>
-                </a>
-              </div>
-
-            </div>
-          </div>
-
-          <!-- TAB 3: PROCEDIMENTOS FACIAIS -->
-          <div data-tab-panel="tab-faciais" class="hidden space-y-8">
-            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
-              
-              <!-- Rinoplastia -->
-              <div class="flat-card p-6 flex flex-col justify-between">
-                <div>
-                  <span class="text-[11px] font-extrabold uppercase text-[#0066CC] tracking-wider block mb-1">Estética e Função</span>
-                  <h4 class="text-lg font-bold text-[#0B2545] mb-2">Rinoplastia</h4>
-                  <p class="text-xs text-[#475569] leading-relaxed font-medium mb-4">
-                    Estruturação e refinamento da pirâmide e dorso nasal, preservando a harmonia com traços étnicos e a respiração.
-                  </p>
-                </div>
-                <a href="contato.html" class="btn-flat-outline w-full py-2.5 text-xs uppercase tracking-wider text-center">
-                  <span>Falar com Especialista</span>
-                </a>
-              </div>
-
-              <!-- Blefaroplastia -->
-              <div class="flat-card p-6 flex flex-col justify-between">
-                <div>
-                  <span class="text-[11px] font-extrabold uppercase text-[#00A86B] tracking-wider block mb-1">Olhar Rejuvenescido</span>
-                  <h4 class="text-lg font-bold text-[#0B2545] mb-2">Blefaroplastia</h4>
-                  <p class="text-xs text-[#475569] leading-relaxed font-medium mb-4">
-                    Cirurgia das pálpebras superiores e inferiores com retirada de bolsas de gordura e pele flácida.
-                  </p>
-                </div>
-                <a href="contato.html" class="btn-flat-outline w-full py-2.5 text-xs uppercase tracking-wider text-center">
-                  <span>Falar com Especialista</span>
-                </a>
-              </div>
-
-              <!-- Lifting Facial -->
-              <div class="flat-card p-6 flex flex-col justify-between">
-                <div>
-                  <span class="text-[11px] font-extrabold uppercase text-[#FF6600] tracking-wider block mb-1">Reposicionamento de SMAS</span>
-                  <h4 class="text-lg font-bold text-[#0B2545] mb-2">Lifting Facial</h4>
-                  <p class="text-xs text-[#475569] leading-relaxed font-medium mb-4">
-                    Suspensão das estruturas profundas da face e pescoço, amenizando vincos e restaurando o ângulo mandibular.
-                  </p>
-                </div>
-                <a href="contato.html" class="btn-flat-outline w-full py-2.5 text-xs uppercase tracking-wider text-center">
-                  <span>Falar com Especialista</span>
-                </a>
-              </div>
-
-              <!-- Otoplastia -->
-              <div class="flat-card p-6 flex flex-col justify-between">
-                <div>
-                  <span class="text-[11px] font-extrabold uppercase text-[#0066CC] tracking-wider block mb-1">Harmonia Auricular</span>
-                  <h4 class="text-lg font-bold text-[#0B2545] mb-2">Otoplastia</h4>
-                  <p class="text-xs text-[#475569] leading-relaxed font-medium mb-4">
-                    Correção de orelhas de abano ou alterações no formato da cartilagem com cicatriz oculta atrás da orelha.
-                  </p>
-                </div>
-                <a href="contato.html" class="btn-flat-outline w-full py-2.5 text-xs uppercase tracking-wider text-center">
-                  <span>Falar com Especialista</span>
-                </a>
-              </div>
-
-              <!-- Bichectomia -->
-              <div class="flat-card p-6 flex flex-col justify-between">
-                <div>
-                  <span class="text-[11px] font-extrabold uppercase text-[#0B2545] tracking-wider block mb-1">Afilamento Facial</span>
-                  <h4 class="text-lg font-bold text-[#0B2545] mb-2">Bichectomia</h4>
-                  <p class="text-xs text-[#475569] leading-relaxed font-medium mb-4">
-                    Remoção controlada das bolsas de Bichat para destacar as maçãs do rosto e afinar o perfil facial.
-                  </p>
-                </div>
-                <a href="contato.html" class="btn-flat-outline w-full py-2.5 text-xs uppercase tracking-wider text-center">
-                  <span>Falar com Especialista</span>
-                </a>
-              </div>
-
-            </div>
-          </div>
-
-          <!-- TAB 4: PROCEDIMENTOS ÍNTIMOS -->
-          <div data-tab-panel="tab-intimos" class="hidden space-y-8">
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
-              
-              <!-- Ninfoplastia -->
-              <div class="flat-card p-6 flex flex-col justify-between">
-                <div>
-                  <span class="text-[11px] font-extrabold uppercase text-[#0066CC] tracking-wider block mb-1">Estética e Conforto</span>
-                  <h4 class="text-lg font-bold text-[#0B2545] mb-2">Ninfoplastia</h4>
-                  <p class="text-xs text-[#475569] leading-relaxed font-medium mb-4">
-                    Correção da hipertrofia dos pequenos lábios vaginais para eliminar desconfortos com roupas justas e atividade física.
-                  </p>
-                </div>
-                <a href="contato.html" class="btn-flat-outline w-full py-2.5 text-xs uppercase tracking-wider text-center">
-                  <span>Falar com Especialista</span>
-                </a>
-              </div>
-
-              <!-- Redução do Monte de Vênus -->
-              <div class="flat-card p-6 flex flex-col justify-between">
-                <div>
-                  <span class="text-[11px] font-extrabold uppercase text-[#FF6600] tracking-wider block mb-1">Região Púbica</span>
-                  <h4 class="text-lg font-bold text-[#0B2545] mb-2">Redução do Monte de Vênus</h4>
-                  <p class="text-xs text-[#475569] leading-relaxed font-medium mb-4">
-                    Lipoaspiração ou ressecção de excesso de pele na região pubiana para atenuar o volume visível sob roupas de banho.
-                  </p>
-                </div>
-                <a href="contato.html" class="btn-flat-outline w-full py-2.5 text-xs uppercase tracking-wider text-center">
-                  <span>Falar com Especialista</span>
-                </a>
-              </div>
-
-              <!-- Flacidez dos Grandes Lábios -->
-              <div class="flat-card p-6 flex flex-col justify-between">
-                <div>
-                  <span class="text-[11px] font-extrabold uppercase text-[#00A86B] tracking-wider block mb-1">Tonificação Íntima</span>
-                  <h4 class="text-lg font-bold text-[#0B2545] mb-2">Tratamento da Flacidez dos Grandes Lábios</h4>
-                  <p class="text-xs text-[#475569] leading-relaxed font-medium mb-4">
-                    Procedimento de lifting ou volumização com enxerto autólogo para restabelecer o turgor e a simetria genital.
-                  </p>
-                </div>
-                <a href="contato.html" class="btn-flat-outline w-full py-2.5 text-xs uppercase tracking-wider text-center">
-                  <span>Falar com Especialista</span>
-                </a>
-              </div>
-
-            </div>
-          </div>
-
-          <!-- TAB 5: TRANSPLANTE FOLICULAR -->
-          <div data-tab-panel="tab-folicular" class="hidden space-y-8">
-            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-              
-              <!-- Transplante Capilar (Cabelo) -->
-              <div class="flat-card p-6 flex flex-col justify-between">
-                <div>
-                  <span class="text-[11px] font-extrabold uppercase text-[#0066CC] tracking-wider block mb-1">Queda de Cabelo ou Falhas</span>
-                  <h4 class="text-xl font-bold text-[#0B2545] mb-2">Transplante Capilar (Cabelo)</h4>
-                  <p class="text-xs text-[#475569] leading-relaxed font-medium mb-4">
-                    Técnica FUE fio a fio sem cicatriz linear para restaurar entradas, coroa e densidade capilar com ângulo de crescimento natural.
-                  </p>
-                </div>
-                <a href="contato.html" class="btn-flat-outline w-full py-2.5 text-xs uppercase tracking-wider text-center">
-                  <span>Falar com Especialista</span>
-                </a>
-              </div>
-
-              <!-- Transplante de Sobrancelhas -->
-              <div class="flat-card p-6 flex flex-col justify-between">
-                <div>
-                  <span class="text-[11px] font-extrabold uppercase text-[#00A86B] tracking-wider block mb-1">Falhas ou Ausência de Fios</span>
-                  <h4 class="text-xl font-bold text-[#0B2545] mb-2">Transplante de Sobrancelhas</h4>
-                  <p class="text-xs text-[#475569] leading-relaxed font-medium mb-4">
-                    Implantação de unidades foliculares ultrafinas para preenchimento definitivo e reconstrução do arco da sobrancelha.
-                  </p>
-                </div>
-                <a href="contato.html" class="btn-flat-outline w-full py-2.5 text-xs uppercase tracking-wider text-center">
-                  <span>Falar com Especialista</span>
-                </a>
-              </div>
-
-            </div>
-          </div>
-
-        </div>
-
-      </div>
-    </section>
-
-    <!-- ========================================================================
-         5. CIRURGIA PROGRAMADA (Layout Split com Imagem Esquerda & Card de Destaque)
-         ======================================================================== -->
-    <section class="py-16 lg:py-24 bg-[#F4F6F9] border-b-2 border-[#CBD5E1]" id="cirurgia-programada">
-      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
-          
-          <!-- Coluna Esquerda: Foto Cobrindo o Fundo da Seção -->
-          <div class="lg:col-span-5 h-full">
-            <div class="sticky top-28 bg-white border-2 border-[#0B2545] p-3 rounded-[2px]">
-              <div class="relative overflow-hidden border-2 border-[#0B2545] rounded-[2px] aspect-[3/4] bg-slate-100">
-                <img 
-                  src="https://images.unsplash.com/photo-1579684385127-1ef15d508118?auto=format&fit=crop&w=900&q=80" 
-                  alt="Planejamento de Cirurgia Hospital Oeste Day" 
-                  class="w-full h-full object-cover"
-                />
-                <div class="absolute inset-0 bg-gradient-to-t from-[#0B2545]/90 via-[#0B2545]/20 to-transparent"></div>
-                <div class="absolute bottom-4 left-4 right-4 text-white">
-                  <span class="text-[10px] font-extrabold uppercase tracking-widest text-[#FF6600] bg-white/10 px-2 py-0.5 rounded-[2px] border border-white/20">
-                    Facilidade & Previsibilidade
-                  </span>
-                  <h4 class="text-lg font-bold text-white mt-1">Sua cirurgia com tranquilidade financeira</h4>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <!-- Coluna Direita: Todo o Conteúdo + Card de Destaque Visual Escuro -->
-          <div class="lg:col-span-7">
-            
-            <h2 class="text-3xl sm:text-4xl font-extrabold text-[#0B2545] tracking-tight leading-tight mb-6">
-              Sua cirurgia, no seu tempo e com parcelas que cabem no seu planejamento.
-            </h2>
-
-            <div class="space-y-4 text-[#475569] text-base leading-relaxed font-medium mb-8">
-              <p>
-                Com a <strong class="text-[#0B2545]">Cirurgia Programada do Hospital Oeste Day</strong>, você pode se organizar financeiramente para realizar sua cirurgia com mais tranquilidade, flexibilidade e segurança.
-              </p>
-              <p>
-                Tudo é planejado diretamente com o hospital, com condições facilitadas e liberdade para escolher a melhor forma de pagamento.
-              </p>
-            </div>
-
-            <!-- Vantagens em Lista Flat -->
-            <div class="mb-8">
-              <h3 class="text-lg font-bold text-[#0B2545] mb-4">Conheça as vantagens:</h3>
-              <ul class="space-y-3.5 text-sm sm:text-base text-[#334155]">
-                <li class="flex items-start gap-3">
-                  <div class="w-5 h-5 rounded-[2px] bg-[#0066CC] text-white flex items-center justify-center shrink-0 mt-0.5 border border-[#0B2545]">
-                    <svg class="w-3.5 h-3.5 stroke-[3]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
-                  </div>
-                  <div><strong class="text-[#0B2545]">Entrada facilitada:</strong> parcele em até 12x sem juros no cartão de crédito.</div>
-                </li>
-                <li class="flex items-start gap-3">
-                  <div class="w-5 h-5 rounded-[2px] bg-[#0066CC] text-white flex items-center justify-center shrink-0 mt-0.5 border border-[#0B2545]">
-                    <svg class="w-3.5 h-3.5 stroke-[3]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
-                  </div>
-                  <div><strong class="text-[#0B2545]">Parcelas flexíveis:</strong> pague o restante via PIX, com opções semanais, quinzenais ou mensais.</div>
-                </li>
-                <li class="flex items-start gap-3">
-                  <div class="w-5 h-5 rounded-[2px] bg-[#0066CC] text-white flex items-center justify-center shrink-0 mt-0.5 border border-[#0B2545]">
-                    <svg class="w-3.5 h-3.5 stroke-[3]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
-                  </div>
-                  <div><strong class="text-[#0B2545]">Sem consulta ao SPC/Serasa:</strong> mais facilidade para iniciar seu planejamento.</div>
-                </li>
-                <li class="flex items-start gap-3">
-                  <div class="w-5 h-5 rounded-[2px] bg-[#0066CC] text-white flex items-center justify-center shrink-0 mt-0.5 border border-[#0B2545]">
-                    <svg class="w-3.5 h-3.5 stroke-[3]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
-                  </div>
-                  <div><strong class="text-[#0B2545]">Prazo de até 12 meses:</strong> com possibilidade de renovação.</div>
-                </li>
-                <li class="flex items-start gap-3">
-                  <div class="w-5 h-5 rounded-[2px] bg-[#0066CC] text-white flex items-center justify-center shrink-0 mt-0.5 border border-[#0B2545]">
-                    <svg class="w-3.5 h-3.5 stroke-[3]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
-                  </div>
-                  <div><strong class="text-[#0B2545]">Antecipação livre:</strong> quite o valor restante quando desejar.</div>
-                </li>
-              </ul>
-            </div>
-
-            <div class="space-y-2 text-[#475569] text-sm sm:text-base leading-relaxed font-medium mb-8">
-              <p class="font-bold text-[#0B2545]">Planeje hoje a cirurgia que você deseja realizar.</p>
-              <p>Entre em contato com nossa equipe, conheça as condições da Cirurgia Programada e descubra como dar o primeiro passo.</p>
-            </div>
-
-            <!-- Sugestão de Destaque Visual Fiel ao Mockup (Dark Card Flat) -->
-            <div class="bg-[#0b0f19] border-2 border-[#0B2545] p-6 sm:p-8 rounded-[2px] text-white">
-              
-              <div class="flex items-center gap-2 text-slate-400 font-extrabold text-[11px] uppercase tracking-wider mb-3">
-                <svg class="w-4 h-4 stroke-[2] text-[#FF6600]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                  <path stroke-linecap="round" stroke-linejoin="round" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/>
-                </svg>
-                <span>PROGRAMA CIRURGIA PROGRAMADA</span>
-              </div>
-
-              <h3 class="text-xl sm:text-2xl font-extrabold text-white mb-2">
-                Seu próximo passo começa com um bom planejamento.
-              </h3>
-              
-              <p class="text-xs sm:text-sm text-slate-400 font-medium mb-6">
-                Mais flexibilidade para organizar o pagamento da sua cirurgia, diretamente com o Grupo Capobianco.
-              </p>
-
-              <!-- Grid 2x2 do Mockup -->
-              <div class="grid grid-cols-2 gap-3 mb-5">
-                <div class="bg-[#1e2638] border-2 border-slate-700 p-4 rounded-[2px]">
-                  <div class="text-xl sm:text-2xl font-extrabold text-white">12x</div>
-                  <div class="text-[11px] text-slate-300 font-semibold mt-1">Sem juros na entrada</div>
-                </div>
-                <div class="bg-[#1e2638] border-2 border-slate-700 p-4 rounded-[2px]">
-                  <div class="text-xl sm:text-2xl font-extrabold text-white">PIX</div>
-                  <div class="text-[11px] text-slate-300 font-semibold mt-1">Parcelas flexíveis</div>
-                </div>
-                <div class="bg-[#1e2638] border-2 border-slate-700 p-4 rounded-[2px]">
-                  <div class="text-xl sm:text-2xl font-extrabold text-white">12 meses</div>
-                  <div class="text-[11px] text-slate-300 font-semibold mt-1">Prazo renovável</div>
-                </div>
-                <div class="bg-[#1e2638] border-2 border-slate-700 p-4 rounded-[2px]">
-                  <div class="text-xl sm:text-2xl font-extrabold text-white">Sem consulta</div>
-                  <div class="text-[11px] text-slate-300 font-semibold mt-1">Ao SPC/Serasa</div>
-                </div>
-              </div>
-
-              <!-- CTA Full Width do Mockup -->
-              <a href="contato.html" class="w-full block py-3.5 px-6 text-center text-sm font-extrabold uppercase tracking-wider text-white bg-[#161c28] hover:bg-[#FF6600] border-2 border-slate-600 hover:border-white transition-colors rounded-[2px]">
-                Quero planejar minha cirurgia
-              </a>
-            </div>
-
-          </div>
-
-        </div>
-      </div>
-    </section>
-
-    <!-- ========================================================================
-         6. TESTIMONIALS (3 Cards Flat com Ícones SVG)
-         ======================================================================== -->
-    <section class="py-16 lg:py-20 bg-white border-b-2 border-[#CBD5E1]">
-      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        
-        <div class="text-center max-w-2xl mx-auto mb-14">
-          <div class="flat-badge text-[#0066CC] border-[#0066CC] mb-3">Histórias Reais</div>
-          <h2 class="text-3xl sm:text-4xl font-extrabold text-[#0B2545] tracking-tight">
-            O que dizem as pacientes que operaram no Oeste Day
-          </h2>
-        </div>
-
-        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
-          
-          <!-- Depoimento 1 -->
-          <div class="flat-card p-8 flex flex-col justify-between">
-            <div>
-              <!-- 5 Estrelas SVG -->
-              <div class="flex items-center gap-1 text-[#FF6600] mb-4">
-                <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
-                <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
-                <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
-                <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
-                <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
-              </div>
-              <p class="text-sm text-[#0B2545] font-medium leading-relaxed italic mb-6">
-                "Fazer minha mastopexia com prótese no Oeste Day foi a melhor decisão. A sensação de estar em um hospital que só faz plástica me passou uma tranquilidade imensa. Voltei para casa no mesmo dia sem nenhuma dor!"
-              </p>
-            </div>
-            <div class="pt-4 border-t-2 border-[#E2E8F0] flex items-center justify-between">
-              <div>
-                <span class="block font-bold text-sm text-[#0B2545]">Mariana S., 34 anos</span>
-                <span class="block text-xs font-semibold text-[#0066CC]">Mastopexia com Prótese</span>
-              </div>
-              <div class="w-8 h-8 bg-[#0066CC] text-white flex items-center justify-center font-bold text-xs rounded-[2px]">MS</div>
-            </div>
-          </div>
-
-          <!-- Depoimento 2 -->
-          <div class="flat-card p-8 flex flex-col justify-between">
-            <div>
-              <div class="flex items-center gap-1 text-[#FF6600] mb-4">
-                <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
-                <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
-                <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
-                <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
-                <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
-              </div>
-              <p class="text-sm text-[#0B2545] font-medium leading-relaxed italic mb-6">
-                "Optei pela Cirurgia Programada após ter gêmeos. Fui pagando sem pesar no bolso e quando chegou o dia da minha lipoabdominoplastia estava tudo resolvido. A barriga ficou retinha e sem diástase."
-              </p>
-            </div>
-            <div class="pt-4 border-t-2 border-[#E2E8F0] flex items-center justify-between">
-              <div>
-                <span class="block font-bold text-sm text-[#0B2545]">Carla M., 41 anos</span>
-                <span class="block text-xs font-semibold text-[#00A86B]">Lipoabdominoplastia</span>
-              </div>
-              <div class="w-8 h-8 bg-[#00A86B] text-white flex items-center justify-center font-bold text-xs rounded-[2px]">CM</div>
-            </div>
-          </div>
-
-          <!-- Depoimento 3 -->
-          <div class="flat-card p-8 flex flex-col justify-between">
-            <div>
-              <div class="flex items-center gap-1 text-[#FF6600] mb-4">
-                <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
-                <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
-                <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
-                <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
-                <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
-              </div>
-              <p class="text-sm text-[#0B2545] font-medium leading-relaxed italic mb-6">
-                "A cintura ficou super desenhada e a gordura enxertada no bumbum ficou perfeita, sem exageros. O atendimento da recepção e das enfermeiras foi impecável do início ao fim."
-              </p>
-            </div>
-            <div class="pt-4 border-t-2 border-[#E2E8F0] flex items-center justify-between">
-              <div>
-                <span class="block font-bold text-sm text-[#0B2545]">Juliana R., 28 anos</span>
-                <span class="block text-xs font-semibold text-[#FF6600]">Lipoescultura 360</span>
-              </div>
-              <div class="w-8 h-8 bg-[#FF6600] text-white flex items-center justify-center font-bold text-xs rounded-[2px]">JR</div>
-            </div>
-          </div>
-
-        </div>
-
-      </div>
-    </section>
-
-    <!-- ========================================================================
-         7. CTA FINAL (Banner Flat de Alta Conversão, 2D, Sem Gradientes)
-         ======================================================================== -->
-    <section class="py-16 lg:py-20 bg-[#0B2545] text-white border-b-2 border-[#0B2545]">
-      <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-        
-        <div class="inline-block bg-[#0066CC] text-white text-xs font-extrabold uppercase tracking-wider px-3.5 py-1 mb-6 rounded-[2px] border-2 border-white">
-          Dê o Primeiro Passo Hoje
-        </div>
-
-        <h2 class="text-3xl sm:text-5xl font-extrabold tracking-tight mb-6 leading-tight">
-          Pronta para viver a transformação que você sempre desejou?
-        </h2>
-
-        <p class="text-base sm:text-lg text-[#CBD5E1] max-w-2xl mx-auto mb-10 font-medium leading-relaxed">
-          Agende sua consulta de triagem no Hospital Dia Oeste Day em Jacarepaguá e conheça nossos planos de cirurgia programada. Atendimento acolhedor, rápido e sem compromisso.
-        </p>
-
-        <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
-          <a href="https://wa.me/552137381500" target="_blank" rel="noopener noreferrer" class="btn-flat-primary px-8 py-4 text-base w-full sm:w-auto uppercase tracking-wider">
-            <!-- SVG WhatsApp / Message -->
-            <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.711 2.598 2.664-.698c.969.585 1.961.905 2.796.905h.005c3.18 0 5.767-2.587 5.768-5.766.001-3.182-2.585-5.77-5.773-5.772zm3.376 8.217c-.14.394-.808.73-1.119.776-.302.044-.693.078-2.227-.557-1.874-.775-3.08-2.679-3.175-2.805-.094-.127-.756-1.008-.756-1.923 0-.916.479-1.365.65-1.547.17-.183.374-.229.5-.229.125 0 .25.002.359.007.115.006.269-.044.421.323.159.382.544 1.328.591 1.424.047.096.079.208.016.333-.063.125-.094.204-.188.313-.094.109-.197.243-.282.327-.094.094-.192.197-.082.386.11.189.489.808 1.05 1.308.723.644 1.332.844 1.521.938.189.094.3.079.412-.047.112-.126.479-.558.607-.749.127-.19.255-.159.426-.095.172.064 1.091.515 1.278.608.188.094.313.141.359.22.047.078.047.453-.093.847z"/></svg>
-            <span>Agendar Avaliação pelo WhatsApp</span>
-          </a>
-          <a href="contato.html" class="btn-flat-outline bg-transparent border-white text-white hover:bg-white hover:text-[#0B2545] px-8 py-4 text-base w-full sm:w-auto uppercase tracking-wider">
-            <span>Ver Mapa & Rotas de Chegada</span>
-          </a>
-        </div>
-
-        <p class="text-xs text-[#94A3B8] font-bold mt-6 tracking-wide">
-          Atendimento de Seg a Sex, das 08h às 18h • Jacarepaguá, Rio de Janeiro - RJ
-        </p>
-
+    <section class="section appointment" aria-labelledby="agendar-titulo">
+      <div class="container appointment-content">
+        <p class="eyebrow">Dê o Primeiro Passo Hoje</p>
+        <h2 id="agendar-titulo">Pronta para viver a transformação<br> que você sempre desejou?</h2>
+        <p>Agende sua consulta de triagem no Hospital Dia Oeste Day em Jacarepaguá e conheça nossos planos de cirurgia programada. Atendimento acolhedor, rápido e sem compromisso.</p>
+        <a class="button button-dark" href="https://wa.me/552137381500">Agendar Avaliação pelo WhatsApp <img src="assets/home/seta-clara.svg" alt=""></a>
+        <p class="appointment-hours">Atendimento de Seg a Sex, das 08h às 18h • Jacarepaguá, Rio de Janeiro - RJ</p>
+        <a class="button button-location" href="contato.html">Ver Mapa &amp; Rotas de Chegada <img src="assets/home/seta-direcoes.svg" alt=""></a>
       </div>
     </section>
   </main>
-
-  <!-- ========================================================================
-       8. FOOTER COMPLETO (Copyright 2026, Links SEO, Redes Sociais SVG)
-       ======================================================================== -->
-  <footer class="bg-white border-t-4 border-[#0B2545] text-[#0B2545] pt-16 pb-12">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      
-      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-10 mb-14">
-        
-        <!-- Coluna 1: Branding & Proposta -->
-        <div class="lg:col-span-2">
-          <div class="flex items-center gap-3 mb-4">
-            <div class="w-10 h-10 bg-[#0066CC] border-2 border-[#0B2545] flex items-center justify-center text-white font-extrabold text-base rounded-[2px]">
-              OD
-            </div>
-            <span class="text-xl font-extrabold tracking-tight text-[#0B2545]">Hospital Oeste Day</span>
-          </div>
-          <p class="text-sm text-[#475569] leading-relaxed font-medium mb-6 max-w-sm">
-            Hospital Dia de referência no Rio de Janeiro dedicado exclusivamente a cirurgias plásticas eletivas e reparadoras. 2.000 m² de centro cirúrgico com os mais rigorosos padrões de assepsia e acolhimento humano.
-          </p>
-          
-          <!-- Redes Sociais SVG Inline -->
-          <div class="flex items-center gap-3">
-            <!-- Instagram -->
-            <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="w-9 h-9 bg-[#F4F6F9] border-2 border-[#0B2545] flex items-center justify-center text-[#0B2545] hover:bg-[#0066CC] hover:text-white transition-all cursor-pointer rounded-[2px]" aria-label="Instagram">
-              <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
-            </a>
-            <!-- WhatsApp -->
-            <a href="https://wa.me/552137381500" target="_blank" rel="noopener noreferrer" class="w-9 h-9 bg-[#F4F6F9] border-2 border-[#0B2545] flex items-center justify-center text-[#0B2545] hover:bg-[#00A86B] hover:text-white transition-all cursor-pointer rounded-[2px]" aria-label="WhatsApp">
-              <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.711 2.598 2.664-.698c.969.585 1.961.905 2.796.905h.005c3.18 0 5.767-2.587 5.768-5.766.001-3.182-2.585-5.77-5.773-5.772zm3.376 8.217c-.14.394-.808.73-1.119.776-.302.044-.693.078-2.227-.557-1.874-.775-3.08-2.679-3.175-2.805-.094-.127-.756-1.008-.756-1.923 0-.916.479-1.365.65-1.547.17-.183.374-.229.5-.229.125 0 .25.002.359.007.115.006.269-.044.421.323.159.382.544 1.328.591 1.424.047.096.079.208.016.333-.063.125-.094.204-.188.313-.094.109-.197.243-.282.327-.094.094-.192.197-.082.386.11.189.489.808 1.05 1.308.723.644 1.332.844 1.521.938.189.094.3.079.412-.047.112-.126.479-.558.607-.749.127-.19.255-.159.426-.095.172.064 1.091.515 1.278.608.188.094.313.141.359.22.047.078.047.453-.093.847z"/></svg>
-            </a>
-            <!-- Facebook -->
-            <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" class="w-9 h-9 bg-[#F4F6F9] border-2 border-[#0B2545] flex items-center justify-center text-[#0B2545] hover:bg-[#0066CC] hover:text-white transition-all cursor-pointer rounded-[2px]" aria-label="Facebook">
-              <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M9 8H6v4h3v12h5V12h3.642L18 8h-4V6.333C14 5.374 14.5 5 15.5 5H18V0h-3.808C10.592 0 9 1.583 9 4.615V8z"/></svg>
-            </a>
-            <!-- YouTube -->
-            <a href="https://youtube.com" target="_blank" rel="noopener noreferrer" class="w-9 h-9 bg-[#F4F6F9] border-2 border-[#0B2545] flex items-center justify-center text-[#0B2545] hover:bg-[#FF6600] hover:text-white transition-all cursor-pointer rounded-[2px]" aria-label="YouTube">
-              <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
-            </a>
-          </div>
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div><img src="assets/home/logo-oeste-day.png" alt="Hospital Oeste Day" width="180" height="50" loading="lazy">
+          <p>Hospital Dia de referência no Rio de Janeiro dedicado exclusivamente a cirurgias plásticas eletivas e reparadoras. 2.000 m² de centro cirúrgico com os mais rigorosos padrões de assepsia e acolhimento humano.</p>
         </div>
-
-        <!-- Coluna 2: Procedimentos -->
-        <div>
-          <h4 class="text-sm font-extrabold uppercase tracking-wider text-[#0B2545] mb-4">Procedimentos</h4>
-          <ul class="space-y-2.5 text-sm font-semibold text-[#475569]">
-            <li><a href="lipoescultura.html" class="hover:text-[#0066CC] transition-colors cursor-pointer">Lipoescultura & Lipo 360</a></li>
-            <li><a href="mastopexia-com-protese.html" class="hover:text-[#0066CC] transition-colors cursor-pointer">Mastopexia com Prótese</a></li>
-            <li><a href="lipoabdominoplastia.html" class="hover:text-[#0066CC] transition-colors cursor-pointer">Lipoabdominoplastia</a></li>
-            <li><a href="mastopexia-sem-protese.html" class="hover:text-[#0066CC] transition-colors cursor-pointer">Mastopexia sem Prótese</a></li>
-            <li><a href="#procedimentos-section" class="hover:text-[#0066CC] transition-colors cursor-pointer text-[#0066CC]">Ver Todos os Procedimentos</a></li>
-          </ul>
-        </div>
-
-        <!-- Coluna 3: Institucional -->
-        <div>
-          <h4 class="text-sm font-extrabold uppercase tracking-wider text-[#0B2545] mb-4">Institucional</h4>
-          <ul class="space-y-2.5 text-sm font-semibold text-[#475569]">
-            <li><a href="sobre.html" class="hover:text-[#0066CC] transition-colors cursor-pointer">Sobre o Oeste Day</a></li>
-            <li><a href="#planos-section" class="hover:text-[#0066CC] transition-colors cursor-pointer">Cirurgia Programada</a></li>
-            <li><a href="faq.html" class="hover:text-[#0066CC] transition-colors cursor-pointer">Perguntas Frequentes (FAQ)</a></li>
-            <li><a href="contato.html" class="hover:text-[#0066CC] transition-colors cursor-pointer">Localização & Rotas</a></li>
-          </ul>
-        </div>
-
-        <!-- Coluna 4: Atendimento & Horários -->
-        <div>
-          <h4 class="text-sm font-extrabold uppercase tracking-wider text-[#0B2545] mb-4">Atendimento</h4>
-          <p class="text-xs font-semibold text-[#475569] mb-2 leading-relaxed">
-            Rua Atininga, 684 – Jacarepaguá, Rio de Janeiro - RJ
-          </p>
-          <p class="text-xs font-semibold text-[#475569] mb-3">
-            Horário: Seg a Sex, das 08h às 18h
-          </p>
-          <p class="text-sm font-extrabold text-[#0066CC]">
-            (21) 3738-1500
-          </p>
-          <p class="text-xs font-bold text-[#00A86B] mt-1">
-            WhatsApp Oficial Ativo
-          </p>
-        </div>
-
+        <div><h2>Procedimentos</h2><ul><li><a href="lipoescultura.html">Lipoescultura &amp; Lipo 360</a></li>
+<li><a href="mastopexia-com-protese.html">Mastopexia com Prótese</a></li>
+<li><a href="lipoabdominoplastia.html">Lipoabdominoplastia</a></li>
+<li><a href="mastopexia-sem-protese.html">Mastopexia sem Prótese</a></li>
+<li><a href="#procedimentos-section">Ver Todos os Procedimentos</a></li></ul></div>
+        <div><h2>Institucional</h2><ul><li><a href="sobre.html">Sobre o Oeste Day</a></li>
+<li><a href="#cirurgia-programada">Cirurgia Programada</a></li>
+<li><a href="faq.html">Perguntas Frequentes (FAQ)</a></li>
+<li><a href="contato.html">Localização &amp; Rotas</a></li></ul></div>
+        <div><h2>Atendimento</h2><ul>
+          <li><a href="contato.html">Rua Atininga, 684 – Jacarepaguá, Rio de Janeiro - RJ</a></li>
+          <li>Horário: Seg a Sex, das 08h às 18h</li>
+          <li><a href="tel:+552137381500">(21) 3738-1500</a></li>
+          <li><a href="https://wa.me/552137381500">WhatsApp Oficial Ativo</a></li>
+        </ul>
+        <div class="footer-social">
+          <a href="https://www.instagram.com/hospital_oesteday/" aria-label="Instagram"><img src="assets/home/instagram.svg" alt=""></a>
+          <a href="tel:+552137381500" aria-label="Ligar para o hospital"><img src="assets/home/telefone.svg" alt=""></a>
+          <a href="contato.html" aria-label="Endereço e rotas"><img src="assets/home/mapa.svg" alt=""></a>
+        </div></div>
       </div>
-
-      <!-- Barra Inferior de Conformidade e Direitos -->
-      <div class="pt-8 border-t-2 border-[#CBD5E1] flex flex-col md:flex-row items-center justify-between text-xs text-[#64748B] font-semibold gap-4">
-        <div>
-          © 2026 Hospital Oeste Day. Todos os direitos reservados.
-        </div>
-        <div class="flex items-center gap-4">
-          <a href="javascript:void(0)" class="hover:text-[#0B2545] transition-colors">Política de Privacidade</a>
-          <span>•</span>
-          <a href="javascript:void(0)" class="hover:text-[#0B2545] transition-colors">Termos de Uso</a>
-          <span>•</span>
-          <span>Membro SBCP com RQE ativo • Resolução CFM nº 1.974/11</span>
-        </div>
-      </div>
-
+      <p class="footer-legal">© 2026 Hospital Oeste Day. Todos os direitos reservados. &nbsp; Política de Privacidade &nbsp; • &nbsp; Termos de Uso &nbsp; • &nbsp; Membro SBCP com RQE ativo • Resolução CFM nº 1.974/11</p>
     </div>
   </footer>
-
-  <!-- Script Modular de Navegação e Acessibilidade -->
-  <script src="nav.js"></script>
 </body>
 </html>
