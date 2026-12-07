@@ -31,8 +31,6 @@ a:hover { text-decoration: underline; }
 .eyebrow { font-size: 10px; font-weight: 600; line-height: 16px; letter-spacing: 1.5px; text-transform: uppercase; }
 .section-heading { display: grid; gap: 16px; margin-bottom: 48px; }
 .prose { display: grid; gap: 16px; }
-.skip-link { position: fixed; z-index: 5; top: 8px; left: 8px; transform: translateY(-160%); background: var(--white); padding: 10px 16px; }
-.skip-link:focus { transform: none; }
 
 .button {
   display: inline-flex;
@@ -57,25 +55,6 @@ a:hover { text-decoration: underline; }
 .button-outline:hover { background: #9999; }
 .button-dark { color: var(--white); background: var(--ink); }
 .button-dark:hover { background: #33332e; }
-
-.topbar { background: var(--ivory); }
-.navigation {
-  min-height: 92px;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 16px;
-  font-size: 14px;
-}
-.brand { flex: none; }
-.brand img, .site-footer img[width="180"] { object-fit: contain; }
-.navigation ul, .site-footer ul { display: flex; list-style: none; margin: 0; padding: 0; }
-.navigation ul { flex-wrap: wrap; justify-content: center; gap: 8px 16px; }
-.navigation a:not(.button), .site-footer a { text-decoration: none; }
-.navigation a:hover, .site-footer a:hover { text-decoration: underline; }
-.nav-phone { color: var(--muted); white-space: nowrap; }
-.nav-action { min-width: 232px; }
-.menu-toggle { background: transparent; border: 1px solid var(--muted); border-radius: 100px; color: inherit; cursor: pointer; font: inherit; padding: 9px 18px; }
 
 .hero {
   --hero-overlay: linear-gradient(90deg, #191917, #19191726);
@@ -167,19 +146,8 @@ a:hover { text-decoration: underline; }
 .appointment-hours { font-size: 14px; }
 .button-location { background: transparent; min-height: 52px; }
 
-.site-footer { padding-block: 64px; color: var(--stone); background: var(--ink); font-size: 14px; }
-.footer-grid { display: grid; grid-template-columns: 1.4fr 1fr 1fr 1.1fr; gap: 44px; }
-.footer-grid h2 { margin-bottom: 12px; color: var(--white); font: 500 24px/32px var(--serif); }
-.footer-grid p { margin-top: 18px; }
-.site-footer ul { flex-direction: column; gap: 12px; }
-.footer-social { display: flex; gap: 18px; margin-top: 16px; align-items: center; }
-.footer-social a { display: grid; place-items: center; min-width: 32px; min-height: 32px; }
-.footer-legal { margin-top: 28px; padding-top: 16px; border-top: 1px solid #ffffff26; font-size: 12px; }
-
 @media (max-width: 1050px) {
   :root { --gutter: 32px; }
-  .nav-action { min-width: auto; }
-  .navigation ul { column-gap: 12px; }
   .about-layout { grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); }
   .feature-grid { grid-template-columns: 1fr; }
 }
@@ -187,11 +155,6 @@ a:hover { text-decoration: underline; }
 @media (max-width: 760px) {
   :root { --gutter: 24px; }
   .section { padding-block: 64px; }
-  .navigation { flex-wrap: wrap; min-height: 72px; padding-block: 14px; }
-  .nav-phone, .nav-action { display: none; }
-  .navigation nav { flex-basis: 100%; }
-  .navigation ul { display: grid; justify-content: stretch; gap: 0; }
-  .navigation li a { display: block; padding-block: 10px; }
   .hero { --hero-overlay: linear-gradient(90deg, #191917fa, #1919179e); min-height: 0; padding-block: 70px; }
   .hero h1 { max-width: 590px; }
   .hero-metrics { flex-wrap: wrap; }
@@ -199,7 +162,7 @@ a:hover { text-decoration: underline; }
   .about-layout, .planning-layout { grid-template-columns: 1fr; }
   .about-copy { padding-top: 0; }
   .architecture-carousel { max-height: 480px; }
-  .feature-grid, .card-grid, .planning-metrics, .footer-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .feature-grid, .card-grid, .planning-metrics { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .planning-photo { max-height: 520px; }
 }
 
@@ -209,7 +172,6 @@ a:hover { text-decoration: underline; }
 
 @media (max-width: 520px) {
   .feature-grid, .card-grid { grid-template-columns: 1fr; }
-  .footer-grid { grid-template-columns: 1fr; gap: 32px; }
   .hero h1 { font-size: clamp(34px, 10vw, 50px); }
   .actions { display: grid; }
   .section-heading { margin-bottom: 32px; }
