@@ -109,16 +109,63 @@ a:hover { text-decoration: underline; }
 .result-copy p:first-of-type { font-weight: 700; }
 .gallery-note { margin: 42px 0; max-width: 970px; font-size: 12px; }
 
-.catalog { position: relative; isolation: isolate; }
-.catalog::before { position: absolute; z-index: -1; inset: 0; background: linear-gradient(180deg, #f3f1ebe6, transparent 46%, var(--ivory) 98%), url("assets/home/textura-catalogo.png") center / cover no-repeat; opacity: .25; content: ""; }
-.catalog-group + .catalog-group { margin-top: 40px; }
-.catalog-group > h3 { margin-bottom: 24px; }
-.procedure-card { display: flex; flex-direction: column; align-items: start; gap: 12px; min-height: 246px; padding: 24px; background: #ffffff80; border-radius: 16px; }
-.procedure-card > p:not(.eyebrow) { color: var(--muted); font-size: 14px; }
-.procedure-card a { display: inline-flex; align-items: center; gap: 8px; margin-top: auto; font-size: 14px; font-weight: 600; text-decoration: none; }
+.catalog { position: relative; isolation: isolate; overflow: clip; background: var(--stone); --catalog-accent: #929487; }
+.catalog::before,
+.catalog::after { position: absolute; z-index: -1; inset: 0; pointer-events: none; content: ""; }
+.catalog::before { background: url("assets/home/textura-catalogo.png") center / cover no-repeat; opacity: .25; }
+.catalog::after { background: linear-gradient(180deg, #f3f1ebe6, #f3f1eb00 46.372%, var(--ivory) 97.544%); }
+.catalog-content { display: grid; gap: 48px; }
+.catalog .section-heading { margin-bottom: 0; }
+.catalog .section-heading > p, .procedure-card p { color: var(--muted); }
+.catalog .eyebrow { font-weight: 500; }
+.catalog-tabs { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 8px; }
+.catalog-tabs button {
+  min-height: 48px;
+  padding: 8px 12px;
+  border: 1px solid var(--catalog-accent);
+  border-radius: 999px;
+  background: transparent;
+  color: var(--ink);
+  font: 600 14px/20px var(--sans);
+  cursor: pointer;
+}
+.catalog-tabs button:hover { background: #92948740; }
+.catalog-tabs button[aria-selected="true"] { background: var(--catalog-accent); }
+.catalog-panel + .catalog-panel { margin-top: 48px; }
+.catalog-tabs:not([hidden]) + .catalog-panels .catalog-panel { margin-top: 0; }
+.catalog-panel > h3 { margin-bottom: 24px; }
+.catalog-grid { align-items: start; }
+.procedure-card { display: flex; flex-direction: column; align-items: start; gap: 16px; min-width: 0; padding: 24px; overflow-wrap: anywhere; background: var(--white); border-radius: 16px; }
+.procedure-card h4 { font-size: 32px; line-height: 40px; }
+.procedure-card > p:not(.eyebrow) { font-size: 14px; line-height: 20px; }
+.procedure-card a { display: inline-flex; align-items: center; justify-content: center; gap: 8px; width: min(232px, 100%); min-height: 36px; font-size: 14px; font-weight: 600; text-decoration: none; }
+.procedure-card a img { flex: none; }
 .procedure-card a:hover { text-decoration: underline; }
-.procedure-card .eyebrow { text-transform: none; color: var(--muted); }
-.catalog-action { margin-top: 48px; text-align: center; }
+.procedure-card .eyebrow { text-transform: none; }
+.catalog-action .button { width: min(232px, 100%); min-height: 52px; gap: 8px; padding-inline: 16px; background: var(--catalog-accent); font-weight: 600; }
+.catalog-action .button:hover { background: #abac9d; }
+
+@media (min-width: 1100px) {
+  .catalog { container-type: inline-size; }
+  .catalog::before {
+    /* Mantém o recorte da textura ao alternar entre painéis de alturas diferentes. */
+    inset: 1856px auto auto -65.82%;
+    width: 1903px;
+    height: 182cqw;
+    background-size: 100% 100%;
+    transform: rotate(-90deg);
+    transform-origin: top left;
+  }
+}
+
+@media (max-width: 850px) {
+  .catalog-content { gap: 32px; }
+  .catalog-tabs { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+
+@media (max-width: 520px) {
+  .catalog-tabs { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
 
 .planning-layout { grid-template-columns: minmax(0, 656fr) minmax(0, 480fr); }
 .planning-copy h2 { margin-block: 4px 10px; }

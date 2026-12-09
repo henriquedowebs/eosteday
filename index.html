@@ -12,9 +12,9 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;700&family=Manrope:wght@400;500;600;700&display=swap">
-  <link rel="stylesheet" href="home.css?v=menu">
-  <script src="home.js?v=menu" defer></script>
-  <link rel="stylesheet" href="site-shell.css">
+  <link rel="stylesheet" href="home.css?v=catalogo-2">
+  <script src="home.js?v=catalogo-2" defer></script>
+  <link rel="stylesheet" href="site-shell.css?v=catalogo">
   <script src="site-nav.js" defer></script>
 </head>
 <body>
@@ -32,7 +32,6 @@
 <li><a href="contato.html">Contato</a></li>
         </ul>
       </nav>
-      <a class="nav-phone" href="tel:+552137381500">(21) 3738-1500</a>
       <a class="site-action nav-action" href="https://wa.me/552137381500">Agendar Avaliação <img src="assets/home/seta-acao.svg" alt=""></a>
     </div>
   </header>
@@ -119,68 +118,225 @@
       </div>
     </section>
     <section class="section catalog" id="procedimentos-section" aria-labelledby="procedimentos-titulo">
-      <div class="container">
+      <div class="container catalog-content">
         <header class="section-heading">
           <p class="eyebrow">Corpo Clínico &amp; Especialidades</p>
           <h2 id="procedimentos-titulo">Procedimentos Cirúrgicos</h2>
           <p>Conheça nosso catálogo cirúrgico completo e planeje seu procedimento com cirurgiões especialistas.</p>
         </header>
-        <div class="catalog-group">
-          <h3>Procedimentos Corporais</h3>
-          <div class="card-grid">
-            <article class="procedure-card">
-              <p class="eyebrow">Contorno Corporal</p>
-              <h4>Lipoaspiração</h4><p>Remoção precisa de acúmulos de gordura resistente em flancos, abdômen e costas para uma silhueta harmoniosa.</p>
-              <a href="https://wa.me/552137381500?text=Ol%C3%A1%2C%20gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20Lipoaspira%C3%A7%C3%A3o.">Falar com especialista <img src="assets/home/seta-catalogo.svg" alt=""></a>
-            </article>
-            <article class="procedure-card">
-              <p class="eyebrow">Definição Muscular</p>
-              <h4>Lipoaspiração de Média Definição</h4><p>Realce das linhas anatômicas e musculares com aspecto atlético elegante e resultado natural.</p>
-              <a href="https://wa.me/552137381500?text=Ol%C3%A1%2C%20gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20Lipoaspira%C3%A7%C3%A3o%20de%20M%C3%A9dia%20Defini%C3%A7%C3%A3o.">Falar com especialista <img src="assets/home/seta-catalogo.svg" alt=""></a>
-            </article>
-            <article class="procedure-card">
-              <p class="eyebrow">Tecnologia Avançada</p>
-              <h4>Lipoaspiração com Argoplasma</h4><p>Associação da retração dérmica por plasma de argônio para máximo estímulo de colágeno e redução da flacidez.</p>
-              <a href="https://wa.me/552137381500?text=Ol%C3%A1%2C%20gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20Lipoaspira%C3%A7%C3%A3o%20com%20Argoplasma.">Falar com especialista <img src="assets/home/seta-catalogo.svg" alt=""></a>
-            </article>
-          </div>
+        <div class="catalog-tabs" role="tablist" aria-label="Categorias de procedimentos" hidden>
+          <button id="tab-corporais" type="button" role="tab" aria-controls="painel-corporais" aria-selected="true" tabindex="0">Procedimentos Corporais</button>
+          <button id="tab-mamarios" type="button" role="tab" aria-controls="painel-mamarios" aria-selected="false" tabindex="-1">Procedimentos Mamários</button>
+          <button id="tab-faciais" type="button" role="tab" aria-controls="painel-faciais" aria-selected="false" tabindex="-1">Procedimentos Faciais</button>
+          <button id="tab-intimos" type="button" role="tab" aria-controls="painel-intimos" aria-selected="false" tabindex="-1">Procedimentos Íntimos</button>
+          <button id="tab-folicular" type="button" role="tab" aria-controls="painel-folicular" aria-selected="false" tabindex="-1">Transplante Folicular</button>
         </div>
-<div class="catalog-group">
-          <h3>Flacidez e Excesso de Pele</h3>
-          <div class="card-grid">
-            <article class="procedure-card">
-              <p class="eyebrow">Parede Abdominal</p>
-              <h4>Abdominoplastia</h4><p>Remoção do excesso de pele inferior e reposicionamento dos músculos retos abdominais (plicatura).</p>
-              <a href="https://wa.me/552137381500?text=Ol%C3%A1%2C%20gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20Abdominoplastia.">Falar com especialista <img src="assets/home/seta-catalogo.svg" alt=""></a>
-            </article>
-            <article class="procedure-card">
-              <p class="eyebrow">Braços Firmes</p>
-              <h4>Lifting de Braços (Braquioplastia)</h4><p>Retirada da pele pendular na região dos tríceps, restaurando o contorno dos membros superiores.</p>
-              <a href="https://wa.me/552137381500?text=Ol%C3%A1%2C%20gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20Lifting%20de%20Bra%C3%A7os%20(Braquioplastia).">Falar com especialista <img src="assets/home/seta-catalogo.svg" alt=""></a>
-            </article>
-            <article class="procedure-card">
-              <p class="eyebrow">Coxas Esculpidas</p>
-              <h4>Lifting de Coxas (Cruroplastia)</h4><p>Eliminação do atrito e da flacidez na face interna das coxas com cicatrizes estrategicamente posicionadas.</p>
-              <a href="https://wa.me/552137381500?text=Ol%C3%A1%2C%20gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20Lifting%20de%20Coxas%20(Cruroplastia).">Falar com especialista <img src="assets/home/seta-catalogo.svg" alt=""></a>
-            </article>
-            <article class="procedure-card">
-              <p class="eyebrow">Mínima Incisão</p>
-              <h4>Miniabdominoplastia</h4><p>Indicada para pacientes com acúmulo de pele moderado restrito à região infraumbilical.</p>
-              <a href="https://wa.me/552137381500?text=Ol%C3%A1%2C%20gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20Miniabdominoplastia.">Falar com especialista <img src="assets/home/seta-catalogo.svg" alt=""></a>
-            </article>
-          </div>
+        <div class="catalog-panels">
+          <section class="catalog-panel" id="painel-corporais" aria-labelledby="titulo-corporais">
+            <h3 id="titulo-corporais">Procedimentos Corporais</h3>
+            <div class="card-grid catalog-grid">
+              <article class="procedure-card">
+                <p class="eyebrow">Contorno Corporal</p>
+                <h4>Lipoaspiração</h4>
+                <p>Remoção precisa de acúmulos de gordura resistente em flancos, abdômen e costas para uma silhueta harmoniosa.</p>
+                <a href="https://wa.me/552137381500?text=Ol%C3%A1%2C%20gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20Lipoaspira%C3%A7%C3%A3o." aria-label="Falar com especialista sobre Lipoaspiração">
+                  Falar com especialista <img src="assets/home/seta-catalogo.svg" alt="">
+                </a>
+              </article>
+              <article class="procedure-card">
+                <p class="eyebrow">Definição Muscular</p>
+                <h4>Lipoaspiração de Média Definição</h4>
+                <p>Realce das linhas anatômicas e musculares com aspecto atlético elegante e resultado natural.</p>
+                <a href="https://wa.me/552137381500?text=Ol%C3%A1%2C%20gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20Lipoaspira%C3%A7%C3%A3o%20de%20M%C3%A9dia%20Defini%C3%A7%C3%A3o." aria-label="Falar com especialista sobre Lipoaspiração de Média Definição">
+                  Falar com especialista <img src="assets/home/seta-catalogo.svg" alt="">
+                </a>
+              </article>
+              <article class="procedure-card">
+                <p class="eyebrow">Tecnologia Avançada</p>
+                <h4>Lipoaspiração com Argoplasma</h4>
+                <p>Associação da retração dérmica por plasma de argônio para máximo estímulo de colágeno e redução da flacidez.</p>
+                <a href="https://wa.me/552137381500?text=Ol%C3%A1%2C%20gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20Lipoaspira%C3%A7%C3%A3o%20com%20Argoplasma." aria-label="Falar com especialista sobre Lipoaspiração com Argoplasma">
+                  Falar com especialista <img src="assets/home/seta-catalogo.svg" alt="">
+                </a>
+              </article>
+              <article class="procedure-card">
+                <p class="eyebrow">Parede Abdominal</p>
+                <h4>Abdominoplastia</h4>
+                <p>Remoção do excesso de pele inferior e reposicionamento dos músculos retos abdominais (plicatura).</p>
+                <a href="https://wa.me/552137381500?text=Ol%C3%A1%2C%20gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20Abdominoplastia." aria-label="Falar com especialista sobre Abdominoplastia">
+                  Falar com especialista <img src="assets/home/seta-catalogo.svg" alt="">
+                </a>
+              </article>
+              <article class="procedure-card">
+                <p class="eyebrow">Mínima Incisão</p>
+                <h4>Miniabdominoplastia</h4>
+                <p>Indicada para pacientes com acúmulo de pele moderado restrito à região infraumbilical.</p>
+                <a href="https://wa.me/552137381500?text=Ol%C3%A1%2C%20gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20Miniabdominoplastia." aria-label="Falar com especialista sobre Miniabdominoplastia">
+                  Falar com especialista <img src="assets/home/seta-catalogo.svg" alt="">
+                </a>
+              </article>
+              <article class="procedure-card">
+                <p class="eyebrow">Braços Firmes</p>
+                <h4>Lifting de Braços (Braquioplastia)</h4>
+                <p>Retirada da pele pendular na região dos tríceps, restaurando o contorno dos membros superiores.</p>
+                <a href="https://wa.me/552137381500?text=Ol%C3%A1%2C%20gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20Lifting%20de%20Bra%C3%A7os%20(Braquioplastia)." aria-label="Falar com especialista sobre Lifting de Braços (Braquioplastia)">
+                  Falar com especialista <img src="assets/home/seta-catalogo.svg" alt="">
+                </a>
+              </article>
+              <article class="procedure-card">
+                <p class="eyebrow">Coxas Esculpidas</p>
+                <h4>Lifting de Coxas (Cruroplastia)</h4>
+                <p>Eliminação do atrito e da flacidez na face interna das coxas com cicatrizes estrategicamente posicionadas.</p>
+                <a href="https://wa.me/552137381500?text=Ol%C3%A1%2C%20gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20Lifting%20de%20Coxas%20(Cruroplastia)." aria-label="Falar com especialista sobre Lifting de Coxas (Cruroplastia)">
+                  Falar com especialista <img src="assets/home/seta-catalogo.svg" alt="">
+                </a>
+              </article>
+              <article class="procedure-card">
+                <p class="eyebrow">Preenchimento Natural</p>
+                <h4>Lipoenxertia Glútea</h4>
+                <p>Utilização da gordura purificada do próprio corpo para projetar, preencher depressões trocantéricas e arredondar os glúteos.</p>
+                <a href="https://wa.me/552137381500?text=Ol%C3%A1%2C%20gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20Lipoenxertia%20Gl%C3%BAtea." aria-label="Falar com especialista sobre Lipoenxertia Glútea">
+                  Falar com especialista <img src="assets/home/seta-catalogo.svg" alt="">
+                </a>
+              </article>
+            </div>
+          </section>
+          <section class="catalog-panel" id="painel-mamarios" aria-labelledby="titulo-mamarios">
+            <h3 id="titulo-mamarios">Procedimentos Mamários</h3>
+            <div class="card-grid catalog-grid">
+              <article class="procedure-card">
+                <p class="eyebrow">Mamas Pequenas ou Sem Volume</p>
+                <h4>Mamoplastia de Aumento</h4>
+                <p>Inclusão de próteses de silicone de alta coesividade com simulação de volume e perfil ideal para o seu tórax.</p>
+                <a href="https://wa.me/552137381500?text=Ol%C3%A1%2C%20gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20Mamoplastia%20de%20Aumento." aria-label="Falar com especialista sobre Mamoplastia de Aumento">
+                  Falar com especialista <img src="assets/home/seta-catalogo.svg" alt="">
+                </a>
+              </article>
+              <article class="procedure-card">
+                <p class="eyebrow">Mamas Grandes / Desconforto</p>
+                <h4>Mamoplastia Redutora</h4>
+                <p>Alívio de peso, dores na coluna e desconforto postural através da remoção cirúrgica do excesso de tecido mamário.</p>
+                <a href="https://wa.me/552137381500?text=Ol%C3%A1%2C%20gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20Mamoplastia%20Redutora." aria-label="Falar com especialista sobre Mamoplastia Redutora">
+                  Falar com especialista <img src="assets/home/seta-catalogo.svg" alt="">
+                </a>
+              </article>
+              <article class="procedure-card">
+                <p class="eyebrow">Flacidez e Queda das Mamas</p>
+                <h4>Mastopexia</h4>
+                <p>Lifting mamário para elevar mamas caídas, reposicionar aréolas e devolver o colo firme (com ou sem prótese).</p>
+                <a href="https://wa.me/552137381500?text=Ol%C3%A1%2C%20gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20Mastopexia." aria-label="Falar com especialista sobre Mastopexia">
+                  Falar com especialista <img src="assets/home/seta-catalogo.svg" alt="">
+                </a>
+              </article>
+              <article class="procedure-card">
+                <p class="eyebrow">Mama Masculina Aumentada</p>
+                <h4>Ginecomastia</h4>
+                <p>Correção cirúrgica do desenvolvimento excessivo de glândula mamária ou acúmulo adiposo no tórax masculino.</p>
+                <a href="https://wa.me/552137381500?text=Ol%C3%A1%2C%20gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20Ginecomastia." aria-label="Falar com especialista sobre Ginecomastia">
+                  Falar com especialista <img src="assets/home/seta-catalogo.svg" alt="">
+                </a>
+              </article>
+            </div>
+          </section>
+          <section class="catalog-panel" id="painel-faciais" aria-labelledby="titulo-faciais">
+            <h3 id="titulo-faciais">Procedimentos Faciais</h3>
+            <div class="card-grid catalog-grid">
+              <article class="procedure-card">
+                <p class="eyebrow">Estética e Função</p>
+                <h4>Rinoplastia</h4>
+                <p>Estruturação e refinamento da pirâmide e dorso nasal, preservando a harmonia com traços étnicos e a respiração.</p>
+                <a href="https://wa.me/552137381500?text=Ol%C3%A1%2C%20gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20Rinoplastia." aria-label="Falar com especialista sobre Rinoplastia">
+                  Falar com especialista <img src="assets/home/seta-catalogo.svg" alt="">
+                </a>
+              </article>
+              <article class="procedure-card">
+                <p class="eyebrow">Olhar Rejuvenescido</p>
+                <h4>Blefaroplastia</h4>
+                <p>Cirurgia das pálpebras superiores e inferiores com retirada de bolsas de gordura e pele flácida.</p>
+                <a href="https://wa.me/552137381500?text=Ol%C3%A1%2C%20gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20Blefaroplastia." aria-label="Falar com especialista sobre Blefaroplastia">
+                  Falar com especialista <img src="assets/home/seta-catalogo.svg" alt="">
+                </a>
+              </article>
+              <article class="procedure-card">
+                <p class="eyebrow">Reposicionamento de SMAS</p>
+                <h4>Lifting Facial</h4>
+                <p>Suspensão das estruturas profundas da face e pescoço, amenizando vincos e restaurando o ângulo mandibular.</p>
+                <a href="https://wa.me/552137381500?text=Ol%C3%A1%2C%20gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20Lifting%20Facial." aria-label="Falar com especialista sobre Lifting Facial">
+                  Falar com especialista <img src="assets/home/seta-catalogo.svg" alt="">
+                </a>
+              </article>
+              <article class="procedure-card">
+                <p class="eyebrow">Harmonia Auricular</p>
+                <h4>Otoplastia</h4>
+                <p>Correção de orelhas de abano ou alterações no formato da cartilagem com cicatriz oculta atrás da orelha.</p>
+                <a href="https://wa.me/552137381500?text=Ol%C3%A1%2C%20gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20Otoplastia." aria-label="Falar com especialista sobre Otoplastia">
+                  Falar com especialista <img src="assets/home/seta-catalogo.svg" alt="">
+                </a>
+              </article>
+              <article class="procedure-card">
+                <p class="eyebrow">Afilamento Facial</p>
+                <h4>Bichectomia</h4>
+                <p>Remoção controlada das bolsas de Bichat para destacar as maçãs do rosto e afinar o perfil facial.</p>
+                <a href="https://wa.me/552137381500?text=Ol%C3%A1%2C%20gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20Bichectomia." aria-label="Falar com especialista sobre Bichectomia">
+                  Falar com especialista <img src="assets/home/seta-catalogo.svg" alt="">
+                </a>
+              </article>
+            </div>
+          </section>
+          <section class="catalog-panel" id="painel-intimos" aria-labelledby="titulo-intimos">
+            <h3 id="titulo-intimos">Procedimentos Íntimos</h3>
+            <div class="card-grid catalog-grid">
+              <article class="procedure-card">
+                <p class="eyebrow">Estética e Conforto</p>
+                <h4>Ninfoplastia</h4>
+                <p>Correção da hipertrofia dos pequenos lábios vaginais para eliminar desconfortos com roupas justas e atividade física.</p>
+                <a href="https://wa.me/552137381500?text=Ol%C3%A1%2C%20gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20Ninfoplastia." aria-label="Falar com especialista sobre Ninfoplastia">
+                  Falar com especialista <img src="assets/home/seta-catalogo.svg" alt="">
+                </a>
+              </article>
+              <article class="procedure-card">
+                <p class="eyebrow">Região Púbica</p>
+                <h4>Redução do Monte de Vênus</h4>
+                <p>Lipoaspiração ou ressecção de excesso de pele na região pubiana para atenuar o volume visível sob roupas de banho.</p>
+                <a href="https://wa.me/552137381500?text=Ol%C3%A1%2C%20gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20Redu%C3%A7%C3%A3o%20do%20Monte%20de%20V%C3%AAnus." aria-label="Falar com especialista sobre Redução do Monte de Vênus">
+                  Falar com especialista <img src="assets/home/seta-catalogo.svg" alt="">
+                </a>
+              </article>
+              <article class="procedure-card">
+                <p class="eyebrow">Tonificação Íntima</p>
+                <h4>Tratamento da Flacidez dos Grandes Lábios</h4>
+                <p>Procedimento de lifting ou volumização com enxerto autólogo para restabelecer o turgor e a simetria genital.</p>
+                <a href="https://wa.me/552137381500?text=Ol%C3%A1%2C%20gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20Tratamento%20da%20Flacidez%20dos%20Grandes%20L%C3%A1bios." aria-label="Falar com especialista sobre Tratamento da Flacidez dos Grandes Lábios">
+                  Falar com especialista <img src="assets/home/seta-catalogo.svg" alt="">
+                </a>
+              </article>
+            </div>
+          </section>
+          <section class="catalog-panel" id="painel-folicular" aria-labelledby="titulo-folicular">
+            <h3 id="titulo-folicular">Transplante Folicular</h3>
+            <div class="card-grid catalog-grid">
+              <article class="procedure-card">
+                <p class="eyebrow">Queda de Cabelo ou Falhas</p>
+                <h4>Transplante Capilar (Cabelo)</h4>
+                <p>Técnica FUE fio a fio sem cicatriz linear para restaurar entradas, coroa e densidade capilar com ângulo de crescimento natural.</p>
+                <a href="https://wa.me/552137381500?text=Ol%C3%A1%2C%20gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20Transplante%20Capilar%20(Cabelo)." aria-label="Falar com especialista sobre Transplante Capilar (Cabelo)">
+                  Falar com especialista <img src="assets/home/seta-catalogo.svg" alt="">
+                </a>
+              </article>
+              <article class="procedure-card">
+                <p class="eyebrow">Falhas ou Ausência de Fios</p>
+                <h4>Transplante de Sobrancelhas</h4>
+                <p>Implantação de unidades foliculares ultrafinas para preenchimento definitivo e reconstrução do arco da sobrancelha.</p>
+                <a href="https://wa.me/552137381500?text=Ol%C3%A1%2C%20gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20Transplante%20de%20Sobrancelhas." aria-label="Falar com especialista sobre Transplante de Sobrancelhas">
+                  Falar com especialista <img src="assets/home/seta-catalogo.svg" alt="">
+                </a>
+              </article>
+            </div>
+          </section>
         </div>
-<div class="catalog-group">
-          <h3>Glúteos Sem Volume ou Projeção</h3>
-          <div class="card-grid">
-            <article class="procedure-card">
-              <p class="eyebrow">Preenchimento Natural</p>
-              <h4>Lipoenxertia Glútea</h4><p>Utilização da gordura purificada do próprio corpo para projetar, preencher depressões trocantéricas e arredondar os glúteos.</p>
-              <a href="https://wa.me/552137381500?text=Ol%C3%A1%2C%20gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20Lipoenxertia%20Gl%C3%BAtea.">Falar com especialista <img src="assets/home/seta-catalogo.svg" alt=""></a>
-            </article>
-          </div>
+        <div class="catalog-action">
+          <a class="button" href="https://wa.me/552137381500">Dúvidas? Fale conosco <img src="assets/home/seta-acao.svg" alt=""></a>
         </div>
-        <div class="catalog-action"><a class="button" href="https://wa.me/552137381500">Dúvidas sobre Cirurgias? Fale Conosco <img src="assets/home/seta-acao.svg" alt=""></a></div>
       </div>
     </section>
     <section class="section planning" id="cirurgia-programada" aria-labelledby="planejamento-titulo">
